@@ -5143,3 +5143,17 @@ function select_to_radio_column_category() {
     
 // global $wp_rewrite;
 // $wp_rewrite->flush_rules(true);
+
+/**
+ * 一覧の最後のページが404になる既存不具合の修正（2026-12 dcWORKS）
+ * テーマの一覧は1ページ10件だが、本体はURLの判定に表示設定の15件を使うため。
+ */
+function pgi_fix_archive_pagination( $query ) {
+    if ( is_admin() || ! $query->is_main_query() ) {
+        return;
+    }
+    if ( $query->is_date() || $query->is_category() || $query->is_tax( 'column-category' ) ) {
+        $query->set( 'posts_per_page', 10 );
+    }
+}
+add_action( 'pre_get_posts', 'pgi_fix_archive_pagination' );
