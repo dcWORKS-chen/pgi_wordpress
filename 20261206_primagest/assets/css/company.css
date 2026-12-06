@@ -4869,3 +4869,16 @@ ul.table-detail li .col01 {
 .group_companies .address__txt a {
   pointer-events: auto !important;
 }
+
+/* 会社基本方針の見出しの文字が右の丸ボタンに重なる既存不具合の修正（2026-12 dcWORKS 追加） */
+.company .section__policy .item__head a {
+  padding-right: 3rem;        /* PC：ボタン2.375rem＋間 */
+}
+.company .section__policy .item__head .nowrap {
+  display: inline-block;      /* この中では改行しない */
+}
+@media (max-width: 750px) {
+  .company .section__policy .item__head a {
+    padding-right: 4.875rem;  /* スマホ：ボタン3.875rem＋間 */
+  }
+}
