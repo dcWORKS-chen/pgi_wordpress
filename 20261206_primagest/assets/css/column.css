@@ -5637,3 +5637,18 @@ ul.table-detail li .col01 {
     display: block;
   }
 }
+
+.column_mokuji h2 .number_h2,
+.column_mokuji h3 .number_h3,
+.column_mokuji h4 .number_h3 {
+  width: auto;          /* 固定幅をやめる */
+  flex-shrink: 0;       /* 番号を縮ませない */
+  padding-right: 0.3em; /* 見出しとの間を半角スペースくらい空ける（元は5px） */
+}
+/* 今までの幅は「最小幅」として残す → 短い番号の見た目はほぼ同じ */
+.column_mokuji h2 .number_h2 { min-width: 1.4rem; }
+.column_mokuji h3 .number_h3, .column_mokuji h4 .number_h3 { min-width: 2.6rem; }
+@media screen and (max-width: 750px) {
+  .column_mokuji h2 .number_h2 { min-width: 2.4rem; }
+  .column_mokuji h3 .number_h3, .column_mokuji h4 .number_h3 { min-width: 4.4rem; }
+}
