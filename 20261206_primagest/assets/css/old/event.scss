@@ -1,0 +1,485 @@
+@import 'common';
+
+.event {
+  .footer {
+    position: relative;
+
+    &:before {
+      content: "";
+      background-color: #FAFAFA;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 30%;
+    }
+  }
+
+  .section__tabs {
+    position: relative;
+    .hastag {
+      padding: size-pc(15, rem) size-pc(30, rem) size-pc(27, rem);
+      display: block;
+      position: absolute;
+      top: size-pc(230, rem);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+      width: size-pc(1020, rem);
+      margin: 0 auto;
+
+      @include sp {
+        margin-bottom: size-sp(95, rem);
+        padding: size-pc(22, rem) size-pc(25, rem) size-pc(20, rem);
+        width: size-sp(670, rem);
+        top: size-sp(730, rem);
+      }
+      &:before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;
+        width: size-pc(1200, rem);
+        background-color: #fff;
+        border-radius: size-pc(10, rem);
+        @include sp {
+          width: 100%;
+          border-radius: size-pc(20, rem);
+        }
+      }
+
+      &__txt {
+        margin-right: size-pc(23, rem);
+        position: relative;
+        font-size: size-pc(16, rem);
+        @include font-jp-medium;
+        display: block;
+        margin: 0 0 size-pc(10, rem);
+
+
+        @include sp {
+          margin-bottom: size-sp(17, rem);
+          display: block;
+          font-size: size-sp(28, rem);
+        }
+      }
+
+      &__list {
+        display: flex;
+        align-items: center;
+        position: relative;
+        @include sp {
+          flex-wrap: wrap;
+        }
+      }
+
+      li {
+        cursor: pointer;
+        display: block;
+        text-decoration: none;
+        border-radius: size-pc(10, rem);
+        @include font-jp;
+        color: #606881;
+        border: 1px solid #A8ADBE;
+        padding: size-pc(1, rem) size-pc(15, rem);
+        @include sp {
+          margin-bottom: size-sp(12, rem);
+          padding: size-sp(4, rem) size-sp(23, rem);
+          white-space: nowrap;
+          border-radius: size-pc(50, rem);
+          border: size-sp(2, rem) solid #C4C4C4;
+          color: #000;
+        }
+        &:not(:last-child) {
+          margin-right: size-pc(10, rem);
+        }
+
+        &.is-active {
+          background-color: #1D3CC6;
+          color: #fff;
+          border-color: #1D3CC6;
+        }
+      }
+    }
+  }
+  .main {
+    .tabs {
+      &__btn {
+        margin-left: auto;
+        margin-right: auto;
+        padding: size-pc(25, rem) 0 0;
+
+        @include sp {
+          padding: size-sp(67, rem) 0 0;
+        }
+
+        @include pc {
+          justify-content: center;
+        }
+
+        @include sp {
+          width: size-sp(678, rem);
+          border-bottom: size-sp(2, rem) solid #C4C4C4;
+        }
+
+        &--item {
+          @include pc {
+            border-bottom: 1px solid #C4C4C4;
+            width: size-pc(272, rem);
+            &:hover {
+              a {
+                color: #1D3CC6;
+              }
+            }
+          }
+
+
+          &.active {
+            position: relative;
+
+            &:after {
+              content: "";
+              width: 100%;
+              height: size-pc(3, rem);
+              background-color: #1D3CC6;
+              position: absolute;
+              bottom: -1px;
+              left: 0;
+
+              @include sp {
+                height: size-sp(6, rem);
+              }
+            }
+
+            a {
+              color: #1D3CC6;
+            }
+          }
+
+          a {
+            font-weight: 500;
+            padding: size-pc(10, rem) size-pc(5, rem);
+            color: #000;
+            @include sp {
+              padding: size-sp(10, rem) size-sp(5, rem) size-sp(21, rem);
+            }
+          }
+        }
+      }
+
+      &__main {
+        background-color: #FAFAFA;
+        padding: size-pc(33, rem) 0 size-pc(171, rem);
+
+        @include sp {
+          padding: size-sp(99, rem) 0 size-sp(111, rem);
+        }
+      }
+    }
+  }
+
+  .heading-event {
+    color: #000000;
+    display: block;
+    text-align: center;
+    margin-bottom: size-pc(23, rem);
+    padding-bottom: size-pc(150, rem);
+    @include sp {
+      margin-bottom: size-sp(100, rem);
+      padding-bottom: size-sp(360, rem);
+      min-height: size-pc(775, rem);
+    }
+
+    &__ttl {
+      margin-bottom: size-pc(2, rem);
+      letter-spacing: 0.1em;
+      @include font-jp-medium;
+      line-height: 2.03;
+      width: 100%;
+      color: #1D3CC6;
+      font-size: size-pc(24, rem);
+
+
+      @include sp {
+        font-size: size-sp(48, rem);
+        letter-spacing: .1em;
+      }
+    }
+
+    &__txt {
+      width: 100%;
+      font-size: size-pc(14, rem);
+      line-height: 1.71428571;
+      letter-spacing: 0;
+
+
+      @include sp {
+        margin-top: size-sp(22, rem);
+        font-size: size-sp(32, rem);
+        line-height: 2.06;
+        letter-spacing: 0.02em;
+      }
+    }
+  }
+
+  .event-content {
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    margin: 0 size-pc(-17, rem);
+
+    &__item {
+      width: size-pc(340, rem);
+      box-sizing: border-box;
+      background-color: #fff;
+      margin: size-pc(34, rem) size-pc(30, rem) size-pc(30, rem) 0;
+      position: relative;
+      @include sp {
+        width: size-pc(670, rem);
+      }
+
+      .img {
+        width: size-sp(340, rem);
+        height: size-sp(191, rem);
+        display: flex;
+        overflow: hidden;
+        @include pc {
+          img {
+            width: size-sp(340, rem);
+          }
+        }
+        @include sp {
+          width: size-sp(678, rem);
+          height: size-sp(356, rem);
+          img {
+            width: size-sp(678, rem);
+          }
+        }
+      }
+
+      @include sp {
+        &:not(:last-child) {
+          margin-bottom: size-sp(62, rem);
+        }
+      }
+
+      &-hidden {
+        width: 100%;
+        text-align: center;
+        padding-top: size-pc(50, rem);
+        font-weight: 500;
+        font-size: size-pc(24, rem);
+        @include sp {
+          font-size: size-sp(43, rem);
+          padding-top: 0;
+          padding-bottom: size-pc(40, rem);
+        }
+      }
+    }
+
+    .label {
+      position: absolute;
+      @include font-jp-medium;
+      color: #fff;
+      padding: size-pc(2, rem) size-pc(18, rem);
+      top: size-pc(-34, rem);
+      right: 0;
+      border-radius: size-pc(5, rem) size-pc(5, rem) 0 0;
+      @include sp {
+        padding: 0 size-sp(18, rem);
+        top: auto;
+        bottom: 100%;
+        font-size: size-sp(24, rem);
+        line-height: size-sp(44, rem);
+        border-radius: size-sp(10, rem) size-sp(10, rem) 0 0;
+      }
+
+      &--color01 {
+        background-color: #3CBEDC;
+      }
+
+      &--color02 {
+        background-color: $blue__color;
+      }
+
+      &--color03 {
+        background-color: #454545;
+      }
+    }
+
+    .info {
+      padding: size-pc(25, rem) size-pc(25, rem) size-pc(58, rem);
+      box-sizing: border-box;
+
+      @include sp {
+        padding: size-sp(32, rem) size-sp(33, rem) size-sp(160, rem);
+      }
+
+      &__cate {
+        margin-bottom: size-pc(9, rem);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @include font-jp-medium;
+        font-size: size-pc(12, rem);
+        line-height: 1.3;
+
+        @include sp {
+          margin-bottom: size-sp(24, rem);
+          font-size: size-sp(24, rem);
+          @include font-en-medium();
+        }
+
+        .txt {
+          color: #1D3CC6;
+        }
+
+        .txt-label {
+          display: flex;
+          align-items: center;
+
+          &__item {
+            color: #ffffff;
+            padding: size-pc(5, rem) size-pc(12, rem);
+            border-radius: size-pc(999, rem);
+
+            @include sp {
+              padding: size-sp(5, rem) size-sp(17, rem);
+            }
+
+            &:not(:first-child) {
+              margin-left: size-pc(12, rem);
+            }
+
+            &--01 {
+              background-color: #1D3CC6;
+            }
+
+            &--02 {
+              background-color: #1893FC;
+            }
+
+            &--03 {
+              background-color: #13C2C2;
+            }
+
+            &--04 {
+              background-color: #F5222D;
+            }
+
+            &--05 {
+              background-color: #707070;
+            }
+          }
+        }
+      }
+
+      &__ttl {
+        @include font-jp-medium;
+        line-height: 1.75;
+        color: #000000;
+        margin-bottom: size-pc(15, rem);
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        @include sp {
+          font-size: size-sp(32, rem);
+          margin-bottom: size-sp(31, rem);
+          line-height: 1.5;
+        }
+      }
+
+      &__txt {
+        line-height: 1.7;
+        margin-bottom: size-pc(20, rem);
+        font-size: size-pc(14, rem);
+        @include sp {
+          font-size: size-pc(28, rem);
+          line-height: size-pc(40, rem);
+        }
+        p {
+          display: flex;
+          &.location {
+            span + span {
+              display: -webkit-box;
+              -webkit-line-clamp: 2;
+              -webkit-box-orient: vertical;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              width: size-pc(215, rem);
+              @include sp {
+                width: size-sp(460, rem);
+              }
+            }
+          }
+        }
+      }
+
+      &__btn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: absolute;
+        left: size-pc(25, rem);
+        right: size-pc(25, rem);
+        bottom: size-pc(18, rem);
+        @include sp {
+          bottom: size-sp(40, rem);
+          left: size-sp(32, rem);
+          right: size-sp(32, rem);
+        }
+        .btn {
+          width: calc(50% - 0.375rem);
+
+          @include sp {
+            width: calc(50% - 0.75rem);
+          }
+
+          &:first-child {
+            background-color: #fff;
+            color: #454545;
+          }
+
+          &:last-child {
+            background-color: #00CB93;
+            color: #fff;
+            border-color: #00CB93;
+          }
+        }
+      }
+    }
+
+    .btn {
+      display: block;
+      border-radius: size-pc(999, rem);
+      padding: size-pc(3, rem) size-pc(10, rem);
+      letter-spacing: 0.02em;
+      @include font-jp-medium;
+      text-align: center;
+      border: size-pc(2, rem) solid #454545;
+      box-sizing: border-box;
+      text-decoration: none;
+
+      @include pc {
+        transition: 0.3s ease-in-out;
+      }
+
+      @include sp {
+        padding: size-sp(17, rem) size-sp(10, rem);
+        border-width: size-sp(4, rem);
+      }
+
+      &:hover {
+        text-decoration: none;
+
+        @include pc {
+          opacity: 0.8;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+@mixin pc() {
+	@media ( min-width: 751px ) {
+		@content;
+	}
+}
+@mixin sp() {
+	@media ( max-width: 750px ) {
+		@content;
+	}
+}
+  
+// size pc
+@function size-pc($size, $unit) {
+	$result: 1em;
+	@if $unit == vw {
+		$result: ($size / $design-pc--width * 100);
+	}
+	@else {
+		$result: $size / $font-size-default;
+	}
+	@return $result + $unit;
+}
+// size sp
+@function size-sp($size, $unit) {
+	$result: 1em;
+	@if $unit == vw {
+		$result: ($size / $design-sp--width * 100);
+	}
+	@else {
+		$result: $size / $font-size-default;
+	}
+	@return $result + $unit;
+}
+
+// only pc or only sp
+.only-sp {
+	@include pc {
+		display: none !important
+	}
+}
+
+.only-pc {
+	@include sp {
+		display: none !important
+	}
+}
+
+//font
+@mixin font-jp() {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-weight: 400;
+}
+
+@mixin font-jp-light() {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-weight: 300;
+}
+
+@mixin font-jp-medium() {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-weight: 500;
+}
+
+@mixin font-jp-bold() {
+	font-family: 'Noto Sans JP', sans-serif;
+	font-weight: 700;
+}
+
+@mixin font-en() {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 400;
+}
+
+@mixin font-en-medium() {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 500;
+}
+
+@mixin font-en-light() {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 300;
+}
+
+@mixin font-en-extra-light() {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 200;
+}
+
+@mixin font-en-thin() {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 100;
+}
+
+@mixin font-en-italic() {
+	font-family: 'Poppins', sans-serif;
+	font-style: italic;
+	font-weight: 100;
+}
+
+.font-jp {
+	@include font-jp();
+}
+
+.font-jp-light {
+	@include font-jp-light();
+}
+
+.font-jp-medium {
+	@include font-jp-medium();
+}
+
+.font-jp-bold {
+	@include font-jp-bold();
+}
+
+.font-en {
+	@include font-en();
+}
+
+.font-en-medium {
+	@include font-en-medium();
+}
+
+.font-en-light {
+	@include font-en-light();
+}
+
+.font-en-extra-light {
+	@include font-en-extra-light();
+}
+
+.font-en-thin {
+	@include font-en-thin();
+}
+
+.font-en-italic {
+	@include font-en-italic();
+}
+
+// text color
+$black__color:  #000;
+
+$white__color: #fff;
+
+$blue__color: #1D3CC6;
+
+$skyblue__color: #1893FC;
+
+$line__color: #D6DCF7;
+
+$background__color1: #F7F9FA;

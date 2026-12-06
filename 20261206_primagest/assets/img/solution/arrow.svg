@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="90" height="62" viewBox="0 0 90 62">
+  <defs>
+    <filter id="arrow" x="0" y="0" width="90" height="62" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feFlood flood-color="#e5e7eb"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#arrow)">
+    <path id="arrow-2" data-name="arrow" d="M30,20,60,52H0Z" transform="translate(75 64) rotate(180)" fill="#fff"/>
+  </g>
+</svg>

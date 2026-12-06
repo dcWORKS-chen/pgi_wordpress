@@ -1,0 +1,324 @@
+@import 'common';
+
+.aboutus {
+  .section {
+    padding: size-pc(58, rem) 0 size-pc(80, rem);
+    overflow: hidden;
+  
+    @include sp {
+      padding: size-sp(84, rem) 0 size-sp(149, rem);
+    }
+  }
+
+  .section__philosophy {
+    margin-bottom: size-pc(85, rem);
+    background: url("../img/aboutus/bg.jpg") no-repeat center top;
+  
+    @include sp {
+      background-image: url("../img/aboutus/sp_bg.jpg");
+      position: relative;
+      padding: size-sp(225, rem) 0 size-sp(211, rem);
+      margin-bottom: size-sp(177, rem);   
+    }
+  
+    .inner3 {
+      @include pc {
+        position: relative;
+      }
+  
+      @include sp {
+        margin-left: size-sp(56, rem);
+        margin-right: size-sp(56, rem);
+      }
+    }
+  
+    .wrap {
+      position: relative;
+      z-index: 1;
+  
+      @include pc {
+        padding: size-pc(129, rem) 0 size-pc(64, rem) size-pc(50, rem);
+      }
+    }
+  
+    .primary__title {
+      margin-bottom: size-pc(43, rem);
+  
+      @include sp {
+        margin-bottom: size-sp(78, rem);
+      }
+  
+      &--en {
+        left: 0;
+        font-size: size-pc(69, rem);
+        opacity: 1;
+        top: size-pc(-22, rem);
+        @include font-en-extra-light();
+        @include sp {
+          font-size: size-sp(98, rem);
+          top: size-sp(-106, rem);
+        }
+      }
+
+      &--jp {
+        font-size: size-pc(26, rem);
+        @include sp {
+          padding-left: size-sp(6, rem);
+          font-size: size-sp(40, rem);
+        }
+      }
+    }
+  
+    .desc {
+      line-height: 2.5;
+      margin-bottom: size-pc(19, rem);
+      color: #000000;
+  
+      @include pc {
+        letter-spacing: 0.1em;
+      }
+  
+      @include sp {
+        font-size: size-sp(32, rem);
+        line-height: 2.18;
+        letter-spacing: 0;
+        margin-bottom: size-sp(71, rem);
+      }
+  
+      p {
+        &:not(:last-child) {
+          margin-bottom: size-pc(40, rem);
+  
+          @include sp {
+            margin-bottom: size-sp(72, rem);
+          }
+        }
+      }
+    }
+  
+    .postscript {
+      color: #1D3CC6;
+      font-size: size-pc(32, rem);
+      line-height: 2.2;
+      @include font-jp-light;
+  
+      @include pc {
+        letter-spacing: 0.1em;
+      }
+  
+      @include sp {
+        font-size: size-pc(41, rem);
+        line-height: 1.7;
+      }
+    }
+  }
+  
+  .section__field {
+    margin-bottom: size-pc(57, rem);
+  
+    @include sp {
+      margin-bottom: size-sp(117, rem);
+    }
+  
+    .secondary__title {
+      margin-bottom: size-pc(110, rem);
+  
+      @include sp {
+        margin-bottom: size-sp(88, rem);
+      }
+    }
+  
+    .img {  
+      text-align: center;
+      width: size-pc(587, rem);
+      margin: 0 auto;
+      @include sp {
+        width: auto;
+        margin: 0 size-sp(-14, rem);
+      }
+    }
+  }
+  
+  .section__partner {
+    margin-bottom: size-pc(79, rem);
+  
+    @include sp {
+      margin-bottom: size-sp(135, rem);
+    }
+  
+    .secondary__title {
+      margin-bottom: size-pc(38, rem);
+  
+      @include sp {
+        margin-bottom: size-sp(153, rem);
+      }
+    }
+  
+    .img {
+      margin-bottom: 20px;
+      margin: 0 auto;
+  
+      @include pc {
+        width: size-pc(1177, rem);
+      }
+  
+      @include sp {
+        width: size-sp(653, rem);
+      }
+    }
+  
+    .primary-btn {
+      margin-top: size-pc(30, rem);
+      
+      @include pc {
+        text-align: right;
+        padding-right: size-pc(3, rem);
+      }
+  
+      @include sp {
+        margin-top: size-sp(131, rem);
+      }
+  
+      a {
+        box-sizing: border-box;
+        
+        @include pc {
+          width: size-pc(280, rem);
+          text-align: left;
+        }
+  
+        @include sp {
+          font-size: size-sp(32, rem);
+        }
+      }
+    }
+  }
+  
+  .section__message {
+    @include sp {
+      background-color: #FAFAFA;
+      padding: size-sp(130, rem) 0 size-sp(336, rem);
+    }
+  
+    .inner {
+      @include pc {
+        position: relative;
+        padding: size-pc(85, rem) 0 size-pc(270, rem);
+        box-sizing: border-box;
+  
+        &:before {
+          content: "";
+          width: size-pc(1146, rem);
+          height: 100%;
+          background-color: #FAFAFA;
+          position: absolute;
+          top: 0;
+          left: size-pc(-140, rem);
+        }
+      }
+    }
+  
+    .secondary__title {
+      margin-bottom: size-pc(38, rem);
+  
+      @include sp {
+        margin-bottom: size-sp(78, rem);
+      }
+    }
+  
+    .info {
+      position: relative;
+      display: flex;
+  
+      @include pc {
+        width: size-pc(1090, rem);
+        margin: 0 auto;
+        align-items: flex-start;
+      }
+  
+      @include sp {
+        flex-direction: column-reverse;
+      }
+  
+      &__txt {
+        letter-spacing: 0.1em;
+        line-height: 2;
+  
+        @include pc {
+          width: calc(100% - 29.875rem);
+          box-sizing: border-box;
+          padding-right: size-pc(75, rem);
+        }
+  
+        @include sp {
+          font-size: size-sp(32, rem);
+          line-height: 2.06;
+          margin-top: size-sp(99, rem);
+          letter-spacing: 0.02em;
+        }
+  
+        p {
+          &:not(:last-child) {
+            margin-bottom: size-pc(32, rem);
+  
+            @include sp {
+              margin-bottom: size-sp(67, rem);
+            }
+          }
+        }
+      }
+  
+      &__img {
+        margin: 0;
+  
+        @include pc {
+          width: size-pc(478, rem);
+          padding-top: size-pc(142, rem);
+        }
+  
+        figcaption {
+          margin-top: size-pc(23, rem);
+          letter-spacing: 0.1em;
+          display: flex;
+          align-items: center;
+  
+          @include sp {
+            font-size: size-sp(32, rem);
+            justify-content: center;
+            margin-top: size-sp(30, rem);
+          }
+  
+          span {
+            letter-spacing: 0.1em;
+            display: inline-block;
+            margin-left: size-pc(18, rem);
+            font-size: size-pc(28, rem);
+  
+            @include sp {
+              font-size: size-sp(41, rem);
+              margin-left: size-sp(44, rem);
+            }
+          }
+        }
+      }
+    }
+  }
+  
+  .section__information {
+    position: relative;
+    top: size-pc(-194, rem);
+    margin-bottom: size-pc(-194, rem);
+  
+    @include sp {
+      top: size-sp(-130, rem);
+      margin-bottom: size-sp(-130, rem);
+    }
+
+    .inner {
+      @include sp {
+        margin-left: size-sp(56, rem);
+      }
+    }
+  }
+}
+

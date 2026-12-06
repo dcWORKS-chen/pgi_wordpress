@@ -1,0 +1,205 @@
+@import 'common';
+
+.news-detail {
+    .section {
+        &__news-detail-ttl {
+            margin-top: size-pc(59, rem);
+            @include sp {
+                margin-top: size-sp(104, rem);
+            }
+            span {
+                @include font-en-light();
+                font-size: size-pc(14, rem);
+                color: #fff;
+                @include sp {
+                    font-size: size-sp(24, rem);
+                    letter-spacing: .1em;
+                }
+
+                &:first-child {
+                    color: rgba($color: #244554, $alpha: .5);
+                }
+            }
+
+            h2 {
+                font-size: size-pc(32, rem);
+                @include font-jp-medium();
+                color: #000;
+                line-height: 1.625;
+                letter-spacing: normal;
+                display: block;
+                @include sp {
+                    padding-bottom: size-sp(66, rem);
+                    font-size: size-sp(40, rem);
+                    line-height: 1.5;
+                }
+                &:before {
+                    width: 100%;
+                    background-color: rgba($color: #1D3CC6, $alpha: .2);
+                    @include sp {
+                        height: size-sp(2, rem);
+                    }
+                }
+                &:after {
+                    height: size-pc(1, rem);
+                    bottom: 0;
+                    @include sp {
+                        height: size-sp(6, rem);
+                        bottom: size-sp(-2, rem);
+                    }
+                }
+            }
+        }
+        &__news-detail-desc {
+            margin-top: size-pc(60, rem);
+            @include sp {
+                margin-top: size-sp(60, rem);
+            }
+            p {
+                margin-bottom: size-pc(58, rem);
+                line-height: 2.25;
+                @include sp {
+                    line-height: 1.8571428571;
+                }
+            }
+
+            h1 {
+                margin-bottom: size-pc(25, rem);
+                font-size: size-pc(28, rem);
+                @include font-jp-medium();
+                @include sp {
+                    margin-bottom: size-sp(17, rem);
+                    font-size: size-sp(40, rem);
+                    letter-spacing: .04em;
+                    line-height: 1.7777777778;
+                }
+            }
+            h2 {
+                margin-bottom: size-pc(25, rem);
+                font-size: size-pc(26, rem);
+                @include font-jp-medium();
+                @include sp {
+                    margin-bottom: size-sp(17, rem);
+                    font-size: size-sp(38, rem);
+                    letter-spacing: .04em;
+                    line-height: 1.7777777778;
+                }
+            }
+            h3 {
+                margin-bottom: size-pc(25, rem);
+                font-size: size-pc(24, rem);
+                @include font-jp-medium();
+                @include sp {
+                    margin-bottom: size-sp(17, rem);
+                    font-size: size-sp(36, rem);
+                    letter-spacing: .04em;
+                    line-height: 1.7777777778;
+                }
+            }
+            h4 {
+                margin-bottom: size-pc(25, rem);
+                font-size: size-pc(22, rem);
+                @include font-jp-medium();
+                @include sp {
+                    margin-bottom: size-sp(17, rem);
+                    font-size: size-sp(32, rem);
+                    letter-spacing: .04em;
+                    line-height: 1.7777777778;
+                }
+            }
+            h5 {
+                margin-bottom: size-pc(25, rem);
+                font-size: size-pc(20, rem);
+                @include font-jp-medium();
+                @include sp {
+                    margin-bottom: size-sp(17, rem);
+                    font-size: size-sp(30, rem);
+                    letter-spacing: .04em;
+                    line-height: 1.7777777778;
+                }
+            }
+
+            iframe {
+                margin: 0 auto;
+                display: block;
+            }
+
+            a {
+                display: inline-block;
+                color: #1D3CC6;
+                @include font-jp-light();
+                font-size: size-pc(14, rem);
+                text-decoration: underline;
+                @include pc {
+                    &:hover {
+                        text-decoration: none;
+                    }
+                }
+
+                @include sp {
+                    font-size: size-sp(28, rem);
+                }
+            }
+
+            img {
+                margin: 0 auto size-pc(58, rem);
+                display: block;
+                width: auto;
+                max-width: 100%;
+                &.aligncenter {
+                    margin: 0 auto size-pc(58, rem);
+                }
+                &.alignleft {
+                    float: left;
+                    margin: 0 size-pc(30, rem) size-pc(30, rem) 0;
+                }
+                &.alignright {
+                    float: right;
+                    margin: 0 0 size-pc(30, rem) size-pc(30, rem);
+                }
+            }
+
+            figcaption {
+                text-align: center;
+            }
+        }
+    }
+    .primary-btn {
+        margin-top: size-pc(114, rem);
+        margin-bottom: size-pc(135, rem);
+        clear: both;
+        @include sp {
+            margin-top: size-sp(147, rem);
+            margin-bottom: size-sp(172, rem);
+        }
+    }
+
+    .category {
+        margin-left: size-pc(16, rem);
+        margin-top: size-pc(0, rem);
+        margin-right: size-pc(16, rem);
+        width: size-pc(87, rem);
+        height: size-pc(26, rem);
+        border-radius: size-pc(40, rem);
+        text-align: center;
+        color: #fff;
+        font-size: size-pc(12, rem);
+        line-height: size-pc(26, rem);
+        display: inline-block;
+        @include sp {
+            width: size-sp(147, rem);
+            height: size-sp(44, rem);
+            font-size: size-sp(26, rem);
+            line-height: size-sp(44, rem);
+        }
+        &--style-topics {
+            background-color: #189CD3;
+        }
+        &--style-company-news {
+            background-color: #1893FC;
+        }
+        &--style-services {
+            background-color: #1D3CC6;
+        }
+    }
+}

@@ -1,0 +1,152 @@
+/* PAGINATION
+ * =================================================================== */
+.pagination {
+    margin-top: 3.75rem;
+    margin-bottom: 8.5rem;
+}
+
+@media (max-width: 750px) {
+    .pagination {
+        margin-top: 4.8125rem;
+        margin-bottom: 9rem;
+    }
+}
+
+.pagination ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.pagination ul .page-number,
+.pagination ul li {
+    padding: 0 0.375rem;
+}
+
+@media (max-width: 750px) {
+    .pagination ul .page-number,
+    .pagination ul li {
+        padding: 0 0.4375rem;
+        font-size: 2.5rem;
+        color: #BFBFBF;
+    }
+}
+
+.pagination ul .page-number span.dots,
+.pagination ul li span.dots {
+    color: #BFBFBF;
+    border: 0;
+}
+
+@media (max-width: 750px) {
+    .pagination ul .page-number span.dots,
+    .pagination ul li span.dots {
+        width: 3.625rem;
+        height: 3.625rem;
+        border: 0.125rem solid #EAEAEA;
+        font-size: 2rem;
+        line-height: 3.375rem;
+        display: inline-block;
+        text-align: center;
+        border-radius: 100%;
+    }
+}
+
+.pagination ul .page-number span[aria-current],
+.pagination ul li span[aria-current] {
+    background-color: #1D3CC6;
+    border-color: #1D3CC6;
+    color: #fff;
+}
+
+.pagination ul .page-number a, .pagination ul .page-number span,
+.pagination ul li a,
+.pagination ul li span {
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid #EAEAEA;
+    border-radius: 100%;
+    text-align: center;
+    line-height: 2.125rem;
+    display: inline-block;
+    font-size: 0.875rem;
+}
+
+@media (min-width: 751px) {
+    .pagination ul .page-number a:hover, .pagination ul .page-number span:hover,
+    .pagination ul li a:hover,
+    .pagination ul li span:hover {
+        background-color: #1D3CC6;
+        border-color: #1D3CC6;
+        color: #fff;
+        text-decoration: none;
+    }
+}
+
+@media (max-width: 750px) {
+    .pagination ul .page-number a, .pagination ul .page-number span,
+    .pagination ul li a,
+    .pagination ul li span {
+        color: #000;
+        width: 3.625rem;
+        height: 3.625rem;
+        border-width: 0.125rem;
+        font-size: 1.75rem;
+        line-height: 3.375rem;
+    }
+}
+
+.pagination ul .page-number a.prev, .pagination ul .page-number a.next, .pagination ul .page-number span.prev, .pagination ul .page-number span.next,
+.pagination ul li a.prev,
+.pagination ul li a.next,
+.pagination ul li span.prev,
+.pagination ul li span.next {
+    font-size: 1.875rem;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 300;
+    line-height: 1.75rem;
+    font-weight: 200;
+}
+
+@media (max-width: 750px) {
+    .pagination ul .page-number a.prev, .pagination ul .page-number a.next, .pagination ul .page-number span.prev, .pagination ul .page-number span.next,
+    .pagination ul li a.prev,
+    .pagination ul li a.next,
+    .pagination ul li span.prev,
+    .pagination ul li span.next {
+        font-size: 3.25rem;
+        line-height: 2.375rem;
+    }
+}
+
+.pagination ul .page-number.active a,
+.pagination ul li.active a {
+    background-color: #1D3CC6;
+    border-color: #1D3CC6;
+    color: #fff;
+}
+
+.pagination ul .page-number.prev a, .pagination ul .page-number.next a,
+.pagination ul li.prev a,
+.pagination ul li.next a {
+    font-size: 1.875rem;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 300;
+    line-height: 1.75rem;
+    font-weight: 200;
+}
+
+@media (max-width: 750px) {
+    .pagination ul .page-number.prev a, .pagination ul .page-number.next a,
+    .pagination ul li.prev a,
+    .pagination ul li.next a {
+        font-size: 3.25rem;
+        line-height: 2.375rem;
+    }
+}

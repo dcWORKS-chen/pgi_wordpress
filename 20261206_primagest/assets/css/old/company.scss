@@ -1,0 +1,1044 @@
+@import 'common';
+
+
+// common
+.company {
+  .heading--img-left::after {
+    background-image: url(/img/company/banner.png);
+    @include sp {
+      content: none;
+    }
+  }
+
+  .section {
+    overflow: hidden;
+  }
+
+  .section__anchor {
+    background-color: #F7F9FA;
+    padding: size-pc(32, rem) 0 size-pc(45, rem);
+
+    @include sp {
+      margin-top: size-sp(82, rem);
+      padding: size-sp(61, rem) 0 size-sp(68, rem);
+    }
+
+    .list-anchor {
+      display: flex;
+      align-items: center;
+
+      @include pc {
+        margin: 0 size-pc(-14, rem);
+      }
+
+      @include sp {
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+
+      &__item {
+        width: 16.6666667%;
+        display: flex;
+
+        @include pc {
+          align-items: center;
+          box-sizing: border-box;
+          padding: 0 size-pc(14, rem);
+        }
+
+        @include sp {
+          align-items: flex-end;
+          width: 47%;
+
+          &:nth-child(n + 3) {
+            margin-top: size-sp(39, rem);
+          }
+        }
+      }
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #606881;
+      @include font-jp-medium;
+      box-sizing: border-box;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+      width: 100%;
+      text-decoration: none;
+      line-height: 1.45;
+
+      @include pc {
+        padding: size-pc(8, rem) size-pc(8, rem);
+      }
+
+      @include sp {
+        font-size: size-sp(28, rem);
+        border-bottom-width: size-sp(2, rem);
+        line-height: 1.43;
+        padding: 0 size-sp(13, rem) size-sp(14, rem);
+      }
+
+      &:after {
+        content: "";
+        border: solid #1D3CC6;
+        border-width: 0 1px 1px 0;
+        display: inline-block;
+        padding: size-pc(4, rem);
+        transform: rotate(45deg);
+        display: inline-block;
+
+        @include sp {
+          border-width: 0 size-sp(3, rem) size-sp(3, rem) 0;
+          padding: size-sp(7, rem);
+          transform: rotate(45deg) translate(size-sp(-6, rem), -1px);
+        }
+      }
+    }
+  }
+
+  .section__profile {
+    padding: size-pc(41, rem) 0 size-pc(84, rem);
+
+    @include sp {
+      padding: size-sp(113, rem) 0 size-sp(110, rem);
+    }
+
+    .secondary__title {
+      margin-bottom: size-pc(32, rem);
+
+      @include sp {
+        margin-bottom: size-sp(79, rem);
+      }
+    }
+
+    &__ttl {
+      margin-bottom: size-pc(21, rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      @include sp {
+        margin-bottom: size-sp(80, rem);
+        display: block;
+      }
+
+      .thumb {
+        img {
+          @include sp {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+
+  .section__message {
+    padding: size-pc(84, rem) 0 size-pc(134, rem);
+    background-color: #F7F9FA;
+
+    @include sp {
+      padding: size-sp(122, rem) 0 size-sp(102, rem);
+    }
+
+    .secondary__title {
+      margin-bottom: size-pc(40, rem);
+
+      @include sp {
+        margin-bottom: size-sp(85, rem);
+      }
+    }
+
+    .content-mess {
+      position: relative;
+      display: flex;
+
+      @include pc {
+        justify-content: space-between;
+        width: size-pc(1085, rem);
+        margin: 0 auto;
+      }
+
+      @include sp {
+        flex-direction: column-reverse;
+      }
+
+      &__info {
+        position: relative;
+
+        @include pc {
+          width: size-pc(635, rem);
+        }
+      }
+
+      &__img {
+        position: relative;
+        margin: 0;
+
+        @include pc {
+          width: size-pc(393, rem);
+          padding-top: size-pc(19, rem);
+        }
+      }
+
+      .ttl {
+        font-size: size-pc(32, rem);
+        line-height: 1.6;
+        @include font-jp-medium;
+        color: #1D3CC6;
+        letter-spacing: 0.04em;
+        margin-bottom: size-pc(37, rem);
+
+        @include sp {
+          font-size: size-sp(58, rem);
+          line-height: 1.3;
+          margin-bottom: size-sp(85, rem);
+        }
+      }
+
+      .img {
+        @include sp {
+          margin: 0 0 size-sp(77, rem);
+        }
+      }
+
+      .txt {
+        @include sp {
+          line-height: 1.85;
+        }
+
+        p {
+          letter-spacing: 0.02em;
+          &:not(:last-child) {
+            margin-bottom: size-pc(30, rem);
+
+            @include sp {
+              margin-bottom: size-sp(53, rem);
+            }
+          }
+        }
+      }
+
+      .caption {
+        position: relative;
+        margin-top: size-pc(26, rem);
+        padding-left: size-pc(17, rem);
+        @include pc {
+          // padding: size-pc(5, rem) 0;
+        }
+
+        @include sp {
+          margin-top: size-sp(30, rem);
+          padding: size-sp(6, rem) size-sp(26, rem);
+          display: flex;
+          align-items: center;
+        }
+
+        &:before {
+          content: "";
+          width: 1px;
+          height: size-pc(75, rem);
+          background-color: #1D3CC6;
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+
+          @include sp {
+            height: 100%;
+            width: size-sp(2, rem);
+          }
+        }
+
+        &__txt {
+          color: #1D3CC6;
+          line-height: 1;
+
+          @include pc {
+            letter-spacing: 0.1em;
+            font-size: size-sp(20, rem);
+          }
+
+          @include sp {
+            font-size: size-sp(32, rem);
+          }
+
+          &--01 {
+            margin-bottom: size-pc(16, rem);
+
+            @include sp {
+              margin-bottom: 0;
+              margin-right: size-sp(20, rem);
+            }
+          }
+
+          &--02 {
+            font-size: size-pc(30, rem);
+
+            @include sp {
+              font-size: size-sp(42, rem);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .section__philosophy {
+    padding: size-pc(83, rem) 0 size-pc(85, rem);
+
+    @include sp {
+      padding: size-sp(123, rem) 0 size-sp(110, rem);
+    }
+
+    .secondary__title {
+      margin-bottom: size-pc(52, rem);
+
+      @include sp {
+        margin-bottom: size-sp(79, rem);
+      }
+    }
+
+    .info-philosophy {
+      margin-bottom: size-pc(50, rem);
+
+      @include sp {
+        margin-bottom: size-sp(74, rem);
+      }
+
+      &__row {
+        @include pc {
+          display: flex;
+        }
+
+        &:not(:last-child) {
+          margin-bottom: size-pc(43, rem);
+
+          @include sp {
+            margin-bottom: size-sp(73, rem);
+          }
+        }
+
+        &:last-child {
+          @include pc {
+            .txt {
+              padding-top: size-pc(31, rem);
+              letter-spacing: 0.02em;
+            }
+          }
+        }
+      }
+
+      .ttl {
+        background-color: #EDF7FF;
+        font-size: size-pc(26, rem);
+        @include font-jp-medium;
+        letter-spacing: 0.1em;
+        color: #000;
+
+        @include pc {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: size-pc(144, rem);
+          width: size-pc(251, rem);
+        }
+
+        @include sp {
+          text-align: center;
+          font-size: size-sp(44, rem);
+          padding: size-sp(47, rem) size-sp(20, rem);
+        }
+      }
+
+      .txt {
+        box-sizing: border-box;
+        letter-spacing: 0.1em;
+        line-height: 1.875;
+
+        @include pc {
+          margin-top: size-pc(-3, rem);
+          padding-left: size-pc(28, rem);
+          width: calc(100% - 15.6875rem);
+        }
+
+        @include sp {
+          line-height: 1.85;
+          margin-top: size-sp(35, rem);
+          letter-spacing: 0.02em;
+        }
+
+        &__color {
+          // color: #1D3CC6;
+        }
+
+        p {
+          @include sp {
+            &:not(:last-child) {
+              margin-bottom: size-sp(21, rem);
+            }
+          }
+        }
+      }
+    }
+
+    .list-numer-detail {
+      padding: 0;
+
+      li {
+        margin-top: size-pc(27, rem);
+        @include sp {
+          margin-top: size-sp(35, rem);
+        }
+
+        &:first-child {
+          margin-top: 0;
+        }
+      }
+    }
+  }
+
+  .section__policy {
+    padding: size-pc(85, rem) 0 size-pc(82, rem);
+    background-color: #F7F9FA;
+
+    @include sp {
+      padding: size-sp(122, rem) 0 size-sp(108, rem);
+    }
+
+    .secondary__title {
+      margin-bottom: size-pc(67, rem);
+
+      @include sp {
+        margin-bottom: size-pc(85, rem);
+      }
+    }
+
+    .policy-nav {
+      position: relative;
+
+      @include pc {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+
+      @include sp {
+        width: size-sp(608, rem);
+        margin: 0 auto;
+      }
+
+      a {
+        color: #000;
+
+        &:hover {
+          text-decoration: none;
+        }
+      }
+    }
+
+    .item {
+      @include pc {
+        box-sizing: border-box;
+        width: calc(50% - 2.938rem);
+
+        &:nth-child(n + 3) {
+          margin-top: size-pc(44, rem);
+        }
+      }
+
+      @include sp {
+        &:not(:last-child) {
+          margin-bottom: size-sp(81, rem);
+        }
+      }
+
+      a {
+        display: block;
+        position: relative;
+        text-decoration: none;
+      }
+
+      .arrow {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: size-pc(38, rem);
+        height: size-pc(38, rem);
+        background-color: #1D3CC6;
+        border-radius: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @include sp {
+          width: size-sp(62, rem);
+          height: size-sp(62, rem);
+        }
+
+        &:after {
+          content: "";
+          border: solid #fff;
+          border-width: 0 size-pc(2, rem) size-pc(2, rem) 0;
+          display: inline-block;
+          padding: size-pc(3, rem);
+          transform: rotate(-45deg) translate(-1px, -1px);
+
+          @include sp {
+            position: absolute;
+            top: 42%;
+            left: 42%;
+            padding: size-sp(5, rem);
+            transform: rotate(-45deg) translate(-50%, -50%);
+            transform-origin: top;
+          }
+        }
+      }
+
+      &__head {
+        font-size: size-pc(24, rem);
+        @include font-jp-medium;
+        border-bottom: 1px solid rgba(29, 60, 198, 0.2);
+
+        @include sp {
+          font-size: size-sp(36, rem);
+          border-bottom-width: size-sp(2, rem);
+        }
+
+        a {
+          padding-bottom: size-pc(22, rem);
+
+          @include sp {
+            padding-bottom: size-sp(32, rem);
+          }
+        }
+
+        .arrow {
+          top: -1px;
+
+          @include sp {
+            top: size-sp(-6, rem);
+          }
+        }
+      }
+
+      &__nav {
+        padding-left: size-pc(45, rem);
+        margin-top: size-pc(37, rem);
+
+        @include sp {
+          padding: 0;
+          margin-top: size-sp(45, rem);
+        }
+
+        li {
+          &:not(:last-child) {
+            margin-bottom: size-pc(14, rem);
+
+            @include sp {
+              margin-bottom: size-sp(22, rem);
+            }
+          }
+        }
+
+        a {
+          color: #0D33E0;
+          display: inline-block;
+          text-decoration: underline;
+
+          @include pc {
+            letter-spacing: 0.1em;
+          }
+
+          @include sp {
+            line-height: 1.43;
+            display: inline-block;
+          }
+
+          &:hover {
+            text-decoration: none;
+          }
+
+          &:after {
+            content: "";
+            border: solid #0D33E0;
+            border-width: 0 1px 1px 0;
+            display: inline-block;
+            padding: size-pc(3, rem);
+            transform: rotate(-45deg) translateX(size-pc(5, rem));
+
+            @include sp {
+              padding: size-pc(7, rem);
+              // position: absolute;
+              // border-width: 0 size-sp(2, rem) size-sp(2, rem) 0;
+              // right: size-sp(-30, rem);
+              // top: 50%;
+              // transform: rotate(-45deg) translate(size-sp(3, rem) ,-50%);
+            }
+          }
+        }
+
+        .arrow {
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+  }
+
+  .section__history {
+    padding: size-pc(108, rem) 0 size-pc(104, rem);
+
+    @include sp {
+      padding: size-sp(122, rem) 0 size-sp(108, rem);
+    }
+
+    .secondary__title {
+      margin-bottom: size-pc(50, rem);
+      @include sp {
+        margin-bottom: size-sp(79, rem);
+      }
+    }
+
+    .timeline {
+      position: relative;
+
+      @include pc {
+        width: size-pc(1085, rem);
+        margin: 0 auto;
+      }
+
+      &:before {
+        content: "";
+        width: size-pc(20, rem);
+        height: 88%;
+        background: url(../img/company/guide_history.png) no-repeat center top / contain;
+        position: absolute;
+        top: size-pc(134, rem);
+
+        @include pc {
+          left: 50.1%;
+          transform: translateX(-50%);
+        }
+
+        @include sp {
+          top: size-sp(146, rem);
+          left: size-sp(46, rem);
+          z-index: 1;
+          background-image: url(../img/company/guide_history_sp.png);
+        }
+      }
+
+      .accordion {
+        width: 100%;
+      }
+    }
+
+    .history-pc {
+      @include pc {
+        display: flex;
+
+        &__item {
+          width: 50%;
+
+          .item {
+            &:not(:last-child) {
+              margin-bottom: size-pc(66, rem);
+            }
+          }
+
+          &:first-child {
+            @include pc {
+              .item {
+                padding-right: size-pc(78, rem);
+
+                &__time {
+                  margin-left: auto;
+                  float: right;
+                }
+              }
+            }
+          }
+
+          &:last-child {
+            @include pc {
+              padding-top: 119px;
+              .item {
+                padding-left: size-pc(81, rem);
+
+                &:before {
+                  right: auto;
+                  left: size-pc(-12, rem);
+                }
+
+                &__time {
+                  &:after {
+                    right: 0;
+                    left: auto;
+                  }
+                }
+
+                &:nth-child(6) {
+                  margin-bottom: size-pc(84, rem);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    .history-sp {
+      position: relative;
+      z-index: 2;
+    }
+
+    .item {
+      box-sizing: border-box;
+      position: relative;
+
+      @include sp {
+        padding-left: size-sp(99, rem);
+
+        &:not(:last-child) {
+          margin-bottom: size-sp(74, rem);
+        }
+      }
+
+      &:before {
+        content: "";
+        width: size-pc(14, rem);
+        height: size-pc(14, rem);
+        border-radius: 100%;
+        position: absolute;
+        top: size-pc(54, rem);
+        background-color: #1D3CC6;
+        border: size-pc(5, rem) solid #FFFFFF;
+        box-shadow: 0 0 0 1px rgba(29, 60, 198, 0.5);
+        z-index: 3;
+
+        @include pc {
+          right: size-pc(-12, rem);
+        }
+
+        @include sp {
+          left: size-sp(10, rem);
+          top: size-sp(79, rem);
+        }
+      }
+
+      &__time {
+        @include font-jp-bold;
+        font-size: size-pc(24, rem);
+        position: relative;
+        padding-bottom: size-pc(32, rem);
+        margin-bottom: size-pc(27, rem);
+        display: inline-block;
+        color: #1D3CC6;
+        line-height: 1.5;
+
+        @include sp {
+          font-size: size-sp(42, rem);
+          margin-bottom: size-sp(22, rem);
+        }
+
+        &:before, &:after {
+          content: "";
+          position: absolute;
+          left: 0;
+        }
+
+        &:before {
+          width: 100%;
+          height: size-pc(3, rem);
+          background-color: #1D3CC6;
+          bottom: 0;
+
+          @include sp {
+            height: size-sp(6, rem);
+          }
+        }
+
+        &:after {
+          bottom: 1px;
+          background-color: rgba(29, 60, 198, 0.5);
+          height: 1px;
+          width: size-pc(193, rem);
+
+          @include sp {
+            left: size-pc(-80, rem);
+            bottom: size-sp(2, rem);
+            height: size-sp(2, rem);
+          }
+        }
+
+        span {
+          font-size: size-pc(14, rem);
+
+          @include sp {
+            font-size: size-sp(28, rem);
+          }
+        }
+      }
+
+      &__txt {
+        line-height: 1.85;
+
+        @include pc {
+          letter-spacing: 0.1em;
+          clear: both;
+          line-height: 2;
+          font-size: size-pc(14, rem);
+        }
+      }
+    }
+  }
+
+  .section__map {
+    padding: size-pc(84, rem) 0 size-pc(85, rem);
+    background-color: #F7F9FA;
+
+    @include sp {
+      padding: size-sp(122, rem) 0 size-sp(109, rem);
+    }
+
+    .secondary__title {
+      margin-bottom: size-pc(55, rem);
+
+      @include sp {
+        margin-bottom: size-sp(80, rem);
+      }
+    }
+
+    .map-img {
+      &__item {
+        background-color: #fff;
+
+        @include pc {
+          display: flex;
+        }
+
+        &:not(:last-child) {
+          margin-bottom: size-pc(30, rem);
+
+          @include sp {
+            margin-bottom: size-sp(80, rem);
+          }
+        }
+
+        &--no-img {
+          .address {
+            @include pc {
+              width: 100% !important;
+              padding-bottom: size-pc(60, rem) !important;
+            }
+          }
+        }
+      }
+
+      .address {
+        padding: size-pc(64, rem) size-pc(36, rem) size-pc(15, rem);
+        box-sizing: border-box;
+
+        @include pc {
+          width: calc(100% - 31.875rem);
+        }
+
+        @include sp {
+          padding: size-sp(57, rem) size-sp(30, rem) size-sp(44, rem);
+        }
+
+        &__ttl {
+          font-size: size-pc(24, rem);
+          @include font-jp-medium;
+          color: #1D3CC6;
+          margin-bottom: size-pc(21, rem);
+
+          @include sp {
+            font-size: size-sp(44, rem);
+            letter-spacing: 0.1em;
+            margin-bottom: size-sp(32, rem);
+          }
+        }
+
+        &__txt {
+          line-height: 1.85;
+          color: #000000;
+
+          @include pc {
+            line-height: 1.71;
+            font-size: size-pc(14, rem);
+          }
+
+          @include sp {
+            letter-spacing: 0.02em;
+          }
+
+          p {
+            @include sp {
+              word-break: break-word;
+              &:not(:last-child) {
+                margin-bottom: size-sp(20, rem);
+              }
+            }
+          }
+
+          a {
+            text-decoration: none;
+
+            @include pc {
+              pointer-events: none;
+            }
+          }
+        }
+      }
+
+      .img {
+        @include pc {
+          width: size-pc(510, rem);
+        }
+      }
+    }
+  }
+
+  .section__service {
+    padding: size-pc(126, rem) 0 size-pc(63, rem);
+
+    @include sp {
+      padding: size-sp(270, rem) 0 size-sp(75, rem);
+    }
+
+    .primary__title {
+      margin-bottom: size-pc(38, rem);
+
+      @include sp {
+        padding-left: size-sp(33, rem);
+        margin-bottom: size-sp(79, rem);
+      }
+
+      &--en {
+        @include pc {
+          top: size-pc(23, rem);
+          left: size-pc(-32, rem);
+        }
+
+        @include sp {
+          left: size-sp(-5, rem);
+          text-transform: uppercase;
+        }
+      }
+
+      &--jp {
+        @include sp {
+          display: inline-block;
+        }
+      }
+    }
+
+    .row {
+      position: relative;
+
+      &:not(:last-child) {
+        margin-bottom: size-pc(144, rem);
+
+        @include sp {
+          margin-bottom: size-sp(318, rem);
+        }
+      }
+
+      &:last-child {
+        @include sp {
+          .row__img {
+            margin-left: size-sp(-40, rem);
+          }
+        }
+      }
+
+      &__head {
+        margin-bottom: size-pc(82, rem);
+
+        @include sp {
+          margin-bottom: size-sp(73, rem);
+        }
+
+        .txt {
+          color: #000000;
+          letter-spacing: 0.1em;
+
+          @include pc {
+            font-size: size-pc(18, rem);
+          }
+
+          @include sp {
+            line-height: 1.85;
+            letter-spacing: 0.02em;
+          }
+        }
+      }
+
+      &__img {
+        text-align: center;
+
+        @include sp {
+          margin: 0 -4px;
+        }
+      }
+    }
+  }
+
+  .section__information {
+    padding: size-pc(63, rem) 0 size-pc(70, rem);
+
+    @include sp {
+      padding: size-sp(75, rem) 0 size-sp(150, rem);
+    }
+
+    .block-company {
+      &:not(:last-child) {
+        margin-bottom: size-pc(80, rem);
+
+        @include sp {
+          margin-bottom: size-sp(40, rem);
+        }
+      }
+
+      &__info {
+        @include pc {
+          padding-top: size-pc(59, rem);
+        }
+      }
+
+      &__ttl {
+        @include pc {
+          margin-bottom: size-pc(16, rem);
+        }
+      }
+
+      &__btn {
+        @include pc {
+          bottom: size-pc(48, rem);
+        }
+      }
+    }
+  }
+}
+
+
+ul.table-detail li .col01 {
+  background-color: #EDF7FF;
+  color: #000;
+}
+
+.accordion__head.is-active .arrow:after {
+  transform: rotate(-135deg);
+  @include sp {
+    transform: rotate(0);
+  }
+}
+
+.accordion__head .arrow {
+  top: 43%;
+  @include sp {
+    top: 50%;
+    right: size-sp(24, rem);
+  }
+}

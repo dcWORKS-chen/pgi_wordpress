@@ -1,0 +1,208 @@
+@import 'common';
+
+.sitemap {
+  .section {
+    .list {
+      h2 {
+        font-size: size-pc(24, rem);
+        line-height: size-pc(40, rem);
+        font-weight: 700;
+        border-bottom: 1px solid #DFE1E6;
+        @include sp {
+          font-size: size-sp(40, rem);
+          line-height: size-sp(40, rem);
+          border-width: size-sp(2, rem);
+        }
+        
+      }
+      h3 {
+        margin: size-pc(33, rem) 0 0 size-pc(17, rem);
+        font-size: size-pc(16, rem);
+        letter-spacing: 0;
+        @include sp {
+          font-size: size-pc(32, rem);
+          line-height: size-pc(40, rem);
+          margin: size-sp(42, rem) 0 0 size-sp(28, rem);
+        }
+      }
+      a {
+        display: flex;
+        padding-left: size-pc(17, rem);
+        position: relative;
+        @include sp {
+          text-decoration: none;
+          padding: 0 0 size-sp(19, rem) size-sp(30, rem);
+          letter-spacing: size-sp(2, rem);
+        }
+        &:before {
+          background: url("/img/common/btn_icon2.svg") no-repeat center center / 100% auto;
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          left: 0;
+          width: size-pc(9, rem);
+          height: size-pc(15, rem);
+          content: "";
+          @include sp {
+            top: size-sp(7, rem);
+            transform: none;
+            width: size-sp(12, rem);
+            height: size-sp(30, rem);
+          }
+        }
+      }
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: left;
+        margin: size-pc(31, rem) size-pc(16, rem) 0;
+        line-height: size-pc(35, rem);
+        letter-spacing: size-pc(1.7, rem);
+        @include sp {
+          margin: size-sp(39, rem) 0 0 size-sp(29, rem);
+          flex-direction: column;
+          
+        }
+        li {
+          &:nth-child(3n+1) {
+            width: size-pc(384, rem);
+            @include sp {
+              width: auto;
+            }
+          }
+          &:nth-child(3n+2) {
+            width: size-pc(374, rem);
+            @include sp {
+              width: auto;
+            }
+          }
+          &:nth-child(3n+3) {
+            width: size-pc(280, rem);
+            @include sp {
+              width: auto;
+            }
+          }
+          @include sp {
+            a {
+              padding: 0 0 size-sp(34, rem) size-sp(30, rem);
+              line-height: size-sp(42, rem);
+              letter-spacing: size-sp(2, rem);
+              font-size: size-sp(32, rem);
+            }
+          }
+        }
+        &.style2 {
+          margin: size-pc(11, rem) size-pc(30, rem) size-pc(-10, rem);
+          @include sp {
+            margin: size-sp(14, rem) 0 0 size-sp(59, rem);
+          }
+          li:nth-child(3n+1) {
+            width: size-pc(371, rem);
+            @include sp {
+              width: auto;
+            }
+          }
+          li:nth-child(3n+3) {
+            width: size-pc(270, rem);
+            @include sp {
+              width: auto;
+            }
+          }
+        }
+        &.style3 {
+          margin: size-pc(11, rem) size-pc(30, rem) size-pc(-10, rem);
+          @include sp {
+            margin: size-sp(14, rem) 0 0 size-sp(59, rem);
+          }
+          li {
+            &:nth-child(2n+1) {
+              width: size-pc(369, rem);
+              @include sp {
+                width: auto;
+              }
+            }
+            &:nth-child(2n+2) {
+              width: size-pc(480, rem);
+              @include sp {
+                width: auto;
+              }
+            }
+          }
+        }
+      }
+    }
+    &__menusp {
+      background-color: #F7F9FA;
+      padding: size-sp(61, rem) 0 size-sp(19, rem);
+      margin: size-sp(83, rem) 0 size-sp(90, rem);
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        li {
+          width: size-sp(310, rem);
+          border-bottom: size-sp(2, rem) solid #DFE1E6;
+          margin-bottom: size-sp(40, rem);
+          a {
+            font-size: size-sp(28, rem);
+            line-height: size-sp(40, rem);
+            color: #606881;
+            padding: 0 0 size-sp(13, rem) size-sp(12, rem);
+            position: relative;
+            text-decoration: none;
+            display: flex;
+            &:after {
+              position: absolute;
+              top: size-sp(6, rem);
+              right: size-sp(10, rem);
+              transform: rotate(90deg);
+              content: "";
+              width: size-sp(25, rem);
+              height: size-sp(25, rem);
+              background: url("/img/common/btn_icon2.svg") no-repeat center center / contain;
+            }
+          }
+        }
+      }
+    }
+    &__aboutus {
+      padding: size-pc(57, rem) 0 size-pc(59, rem);
+      @include sp {
+        padding: 0 0 size-sp(88, rem);
+      }
+    }
+    &__service {
+      padding-bottom: size-pc(51, rem);
+      h2 a:hover {
+        text-decoration: none;
+      } 
+      @include sp {
+        padding-bottom: size-sp(59, rem);
+      }
+    }
+    &__solution {
+      padding-bottom: size-pc(61, rem);
+    }
+    &__product {
+      padding-bottom: size-pc(61, rem);
+    }
+    &__case {
+      padding-bottom: size-pc(63, rem);
+    }
+    &__event {
+      padding-bottom: size-pc(52, rem);
+    }
+    &__support {
+      padding-bottom: size-pc(51, rem);
+    }
+    &__company {
+      padding-bottom: size-pc(51, rem);
+    }
+    &__recruit {
+      padding-bottom: size-pc(51, rem);
+    }
+    &__news {
+      padding-bottom: size-pc(77, rem);
+    }
+  }
+}

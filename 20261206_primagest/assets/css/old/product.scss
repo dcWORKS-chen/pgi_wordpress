@@ -1,0 +1,661 @@
+@import 'common';
+.product {
+    .section {
+        &__top {
+            &--txt {
+                font-size: size-pc(18, rem);
+                line-height: size-pc(36, rem);
+                padding: size-pc(34, rem) 0 size-pc(75, rem);
+                letter-spacing: size-pc(1, rem);
+                @include sp {
+                    font-size: size-sp(32, rem);
+                    line-height: size-sp(66, rem);
+                    padding: size-sp(73, rem) 0 size-sp(76, rem);
+                    letter-spacing: size-sp(1, rem);
+                }
+            }
+            &--search {
+                display: flex;
+                justify-content: flex-end;
+                position: absolute;
+                right: 0;
+                top: size-pc(43, rem);
+                z-index: 1;
+                @include sp {
+                    position: relative;
+                    top: 0;
+                    margin-bottom: 80px;
+                }
+                .icon {
+                    position: absolute;
+                    top: 50%;
+                    left: 10px;
+                    transform: translateY(-50%);
+                    opacity: 0;
+                    transition: opacity 0.3s ease;
+                    img {
+                        width: size-pc(30, rem);
+                        height: size-pc(30, rem);
+                        @include sp {
+                            width: size-sp(35, rem);
+                            height: size-sp(35, rem);
+                        }
+                    }
+                }
+                input {
+                    border: 1px solid #BFC2CC;
+                    height: size-pc(66, rem);
+                    border-radius: size-pc(50, rem);
+                    width: size-pc(350, rem);
+                    padding: 0 size-pc(20, rem) 0 size-pc(30, rem);
+                    box-sizing: border-box;
+                    transition: all 0.3s ease;
+                    &:focus {
+                        border: 1px solid #1893FC;
+                        outline: none;
+                        padding-left: size-pc(50, rem);
+                        & ~ span {
+                            opacity: 1;
+                        }
+                    }
+                    @include sp {
+                        width: size-sp(670, rem);
+                        height: size-sp(80, rem);
+                        font-size: size-sp(22, rem);
+                        padding-left: size-sp(22, rem);
+                        padding-right: size-sp(255, rem);
+                        border-radius: size-sp(90, rem);
+                    }
+                }
+                button {
+                    border: none;
+                    outline: none;
+                    box-shadow: none;
+                    background-color: $skyblue__color;
+                    padding: 0 size-pc(35, rem);
+                    height: size-pc(66, rem);
+                    color: $white__color;
+                    border-radius: size-pc(50, rem);
+                    font-size: size-pc(18, rem);
+                    @include font-jp-medium();
+                    position: absolute;
+                    top: 0;
+                    right: 0;
+                    cursor: pointer;
+                    @include sp {
+                        height: size-sp(80, rem);
+                        font-size: size-sp(26, rem);
+                        padding: 0 size-pc(24, rem);
+                    }
+                }
+            }
+        }
+        &__software {
+            background-color: $background__color1;
+            padding: size-pc(82, rem) 0 size-pc(80, rem);
+            @include sp {
+                padding: size-sp(124, rem) 0 size-sp(116, rem);
+            }
+            h2 {
+                text-align: center;
+                font-size: size-pc(36, rem);
+                @include font-jp-medium();
+                text-align: center;
+                padding: 0 0 size-sp(50, rem);
+                color: $blue__color;
+                letter-spacing: size-pc(4, rem);
+                @include sp {
+                    font-size: size-sp(44, rem);
+                    padding-bottom: size-sp(60, rem);
+                }
+            }
+            &--list {
+                ul {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    align-items: center;
+                    flex: 0 size-pc(503, rem);
+                    margin-top: size-sp(60, rem);
+                    @include sp {
+                        flex: size-sp(605, rem);
+                        margin-left: size-sp(30, rem);
+                        margin-top: size-sp(70, rem);
+                    }
+                    li {
+                        border-bottom: 1px solid $line__color;
+                        &:nth-child(1) {
+                            border-top: 1px solid $line__color;
+                        }
+                        &:nth-child(2) {
+                            border-top: 1px solid $line__color;
+                            @include sp {
+                                border-top: none;
+                            }
+                        }
+                        a {
+                            width: size-pc(503, rem);
+                            height: size-pc(113, rem);
+                            font-size: size-pc(24, rem);
+                            line-height: size-pc(32, rem);
+                            color: $black__color;
+                            letter-spacing: size-pc(3, rem);
+                            display: flex;
+                            align-items: center;
+                            position: relative;
+                            @include sp {
+                                width: size-sp(605, rem);
+                                font-size: size-sp(27, rem);
+                                line-height: size-sp(42, rem);
+                                padding: size-sp(50, rem) 0;
+                                text-decoration: none;
+                                height: auto;
+                            }
+                            &:after {
+                                background: url("/img/common/btn_icon1.svg") no-repeat center center / contain;
+                                position: absolute;
+                                top: 50%;
+                                transform: translateY(-50%);
+                                right: 0;
+                                width: size-pc(44, rem);
+                                height: size-pc(44, rem);
+                                content: "";
+                                transition: opacity 0.3s ease;
+                                border-radius: 50%;
+                                @include sp {
+                                    width: size-sp(62, rem);
+                                    height: size-sp(62, rem);
+                                }
+                            }
+                            &:hover {
+                                text-decoration: none;
+                                &:after {
+                                    opacity: 0.7;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &__hardware {
+            padding: size-pc(121, rem) 0 0;
+            position: relative;
+            h2 {
+                text-align: center;
+                font-size: size-pc(36, rem);
+                @include font-jp-medium();
+                text-align: center;
+                padding: 0 0 size-sp(50, rem);
+                color: $blue__color;
+                letter-spacing: size-pc(4, rem);
+                @include sp {
+                    font-size: size-sp(44, rem);
+                    padding-bottom: size-sp(76, rem);
+                }
+            }
+            &--list {
+                ul {
+                    display: flex;
+                    flex-wrap: wrap;
+                    flex: 0 size-pc(504, rem);
+                    justify-content: space-between;
+                    margin-top: size-sp(60, rem);
+                    @include sp {
+                        flex: size-sp(605, rem);
+                        margin-left: size-sp(30, rem);
+                        margin-top: size-sp(70, rem);
+                    }
+                    li {
+                        border-bottom: 1px solid $line__color;
+                        &:nth-child(1) {
+                            border-top: 1px solid $line__color;
+                        }
+                        &:nth-child(2) {
+                            border-top: 1px solid $line__color;
+                            @include sp {
+                                border-top: none;
+                            }
+                        }
+                        a {
+                            width: size-pc(504, rem);
+                            font-size: size-pc(24, rem);
+                            line-height: size-pc(32, rem);
+                            color: $black__color;
+                            letter-spacing: size-pc(3, rem);
+                            display: inline-block;
+                            position: relative;
+                            padding: size-pc(40, rem) 0;
+                            @include sp {
+                                width: size-sp(605, rem);
+                                font-size: size-sp(27, rem);
+                                line-height: size-sp(42, rem);
+                                padding: size-sp(50, rem) 0;
+                                text-decoration: none;
+                            }
+                            &:after {
+                                background: url("/img/common/btn_icon1.svg") no-repeat center center / contain;
+                                position: absolute;
+                                top: 50%;
+                                transform: translateY(-50%);
+                                right: 0;
+                                width: size-pc(44, rem);
+                                height: size-pc(44, rem);
+                                content: "";
+                                transition: opacity 0.3s ease;
+                                border-radius: 50%;
+                                @include sp {
+                                    width: size-sp(62, rem);
+                                    height: size-sp(62, rem);
+                                }
+                            }
+                            &:hover {
+                                text-decoration: none;
+                                &:after {
+                                    opacity: 0.7;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &__old {
+            margin: size-pc(77, rem) auto size-pc(120, rem);
+            background-color: #F7F9FA;
+            font-size: size-pc(18, rem);
+            line-height: size-pc(32, rem);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: size-pc(130, rem);
+            width: size-pc(750, rem);
+            @include sp {
+                margin-left: size-sp(40, rem);
+                margin-right: size-sp(40, rem);
+                font-size: size-sp(27, rem);
+                line-height: size-sp(42, rem);
+                flex-direction: column;
+                align-items: normal;
+                width: auto;
+            }
+            li {
+                padding: 0 size-pc(75, rem);
+                a {
+                    position: relative;
+                    &:after {
+                        background: url("../img/common/btn_icon6.svg") no-repeat center top / 100% auto;
+                        width: size-pc(10, rem);
+                        height: size-pc(18, rem);
+                        content: "";
+                        position: absolute;
+                        top: 50%;
+                        transform: translateY(-50%);
+                        right: size-pc(-20, rem);
+                        @include sp {
+                            width: size-sp(14, rem);
+                            height: size-sp(25, rem);
+                            right: size-sp(-20, rem);
+                        }
+                    }
+                }
+                @include sp {
+                    padding: size-sp(20, rem) size-sp(30, rem);
+                    a {
+                        text-decoration: none;
+                    }
+                }
+            }
+        }
+    }
+
+    //software category
+    &__software {
+        .section {
+            &__main {
+                background-color: $background__color1;
+                padding: size-pc(81, rem) 0 size-pc(29, rem);
+                position: relative;
+                @include sp {
+                    padding: size-sp(117, rem) 0;
+                }
+                &:after {
+                    position: absolute;
+                    bottom: size-sp(-158, rem);
+                    left: 0;
+                    right: 0;
+                    background-color: $background__color1;
+                    content: "";
+                    height: size-sp(158, rem);
+                }
+                h2 {
+                    text-align: center;
+                    font-size: size-pc(36, rem);
+                    @include font-jp-medium();
+                    text-align: center;
+                    padding: 0 0 size-sp(65, rem);
+                    color: $blue__color;
+                    letter-spacing: size-pc(4, rem);
+                    @include sp {
+                        font-size: size-sp(44, rem);
+                        padding-bottom: size-sp(76, rem);
+                    }
+                }
+                ul {
+                    display: flex;
+                    flex-wrap: wrap;
+                    flex: 0 size-pc(503, rem);
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: size-sp(104, rem);
+                    @include sp {
+                        flex: size-sp(605, rem);
+                        margin-left: size-sp(30, rem);
+                        margin-bottom: size-pc(80, rem);
+                    }
+                    li {
+                        border-bottom: 1px solid $line__color;
+                        &:nth-child(1) {
+                            border-top: 1px solid $line__color;
+                        }
+                        &:nth-child(2) {
+                            border-top: 1px solid $line__color;
+                            @include sp {
+                                border-top: none;
+                            }
+                        }
+                        a {
+                            width: size-pc(503, rem);
+                            font-size: size-pc(18, rem);
+                            line-height: size-pc(32, rem);
+                            color: $black__color;
+                            display: flex;
+                            align-items: center;
+                            position: relative;
+                            height: size-pc(112, rem);
+                            letter-spacing: size-pc(2, rem);
+                            @include sp {
+                                width: size-sp(605, rem);
+                                font-size: size-sp(27, rem);
+                                line-height: size-sp(42, rem);
+                                height: size-sp(143, rem);
+                                letter-spacing: size-pc(3, rem);
+                                text-decoration: none;
+                            }
+                            &:after {
+                                background: url("/img/common/btn_icon1.svg") no-repeat center center / contain;
+                                position: absolute;
+                                top: 50%;
+                                transform: translateY(-50%);
+                                right: 0;
+                                width: size-pc(44, rem);
+                                height: size-pc(44, rem);
+                                content: "";
+                                transition: opacity 0.3s ease;
+                                border-radius: 50%;
+                                @include sp {
+                                    width: size-sp(62, rem);
+                                    height: size-sp(62, rem);
+                                }
+                            }
+                            &:hover {
+                                text-decoration: none;
+                                &:after {
+                                    opacity: 0.7;
+                                }
+                            }
+                        }
+                    }
+                }
+                .primary-btn {
+                    a {
+                        width: size-pc(120, rem);
+                        @include sp {
+                            width: size-sp(605, rem);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    //hardware category
+    &__hardware {
+        .section {
+            &__main {
+                background-color: $background__color1;
+                padding: size-pc(80, rem) 0 size-pc(30, rem);
+                position: relative;
+                @include sp {
+                    padding: size-sp(117, rem) 0;
+                }
+                &:after {
+                    position: absolute;
+                    bottom: size-sp(-158, rem);
+                    left: 0;
+                    right: 0;
+                    background-color: $background__color1;
+                    content: "";
+                    height: size-sp(158, rem);
+                }
+                h2 {
+                    text-align: center;
+                    font-size: size-pc(36, rem);
+                    @include font-jp-medium();
+                    text-align: center;
+                    padding: 0 0 size-sp(63, rem);
+                    color: $blue__color;
+                    @include sp {
+                        font-size: size-sp(44, rem);
+                        padding-bottom: size-sp(76, rem);
+                    }
+                }
+                &--list {
+                    &.style-text {
+                        ul {
+                            display: flex;
+                            flex-wrap: wrap;
+                            flex: 0 size-pc(503, rem);
+                            justify-content: space-between;
+                            align-items: center;
+                            margin-bottom: size-sp(104, rem);
+                            @include sp {
+                                flex: size-sp(605, rem);
+                                margin-left: size-sp(30, rem);
+                                margin-bottom: size-pc(80, rem);
+                            }
+                            li {
+                                border-bottom: 1px solid $line__color;
+                                &:nth-child(1) {
+                                    border-top: 1px solid $line__color;
+                                }
+                                &:nth-child(2) {
+                                    border-top: 1px solid $line__color;
+                                    @include sp {
+                                        border-top: none;
+                                    }
+                                }
+                                a {
+                                    width: size-pc(503, rem);
+                                    font-size: size-pc(18, rem);
+                                    line-height: size-pc(32, rem);
+                                    color: $black__color;
+                                    display: flex;
+                                    align-items: center;
+                                    position: relative;
+                                    height: size-pc(112, rem);
+                                    letter-spacing: size-pc(2, rem);
+                                    @include sp {
+                                        width: size-sp(605, rem);
+                                        font-size: size-sp(27, rem);
+                                        line-height: size-sp(42, rem);
+                                        height: size-sp(143, rem);
+                                        letter-spacing: size-pc(3, rem);
+                                        text-decoration: none;
+                                    }
+                                    &:after {
+                                        background: url("/img/common/btn_icon1.svg") no-repeat center center / contain;
+                                        position: absolute;
+                                        top: 50%;
+                                        transform: translateY(-50%);
+                                        right: 0;
+                                        width: size-pc(44, rem);
+                                        height: size-pc(44, rem);
+                                        content: "";
+                                        transition: opacity 0.3s ease;
+                                        border-radius: 50%;
+                                        @include sp {
+                                            width: size-sp(62, rem);
+                                            height: size-sp(62, rem);
+                                        }
+                                    }
+                                    &:hover {
+                                        text-decoration: none;
+                                        &:after {
+                                            opacity: 0.7;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    &.style-img {
+                        ul {
+                            display: flex;
+                            flex-wrap: wrap;
+                            flex: 0 0 size-pc(350, rem);
+                            justify-content: space-between;
+                            margin-bottom: size-pc(62, rem);
+                            @include sp {
+                                flex: size-sp(670, rem);
+                                margin-bottom: size-sp(60, rem);
+                            }
+                            li {
+                                position: relative;
+                                width: size-pc(350, rem);
+                                color: $white__color;
+                                margin-bottom: size-pc(17, rem);
+                                @include sp {
+                                    width: size-sp(670, rem);
+                                    margin-bottom: size-sp(19, rem);
+                                }
+                                &:after {
+                                    background: url("/img/common/btn_icon1.svg") no-repeat center center / 98% auto;
+                                    position: absolute;
+                                    bottom: size-pc(16, rem);
+                                    right: size-pc(20, rem);
+                                    width: size-pc(44, rem);
+                                    height: size-pc(44, rem);
+                                    content: "";
+                                    pointer-events: none;
+                                    transition: opacity 0.3s ease;
+                                    border-radius: 50%;
+                                    @include sp {
+                                        bottom: inherit;
+                                        transform: translateY(-50%);
+                                        top: 50%;
+                                        right: size-pc(24, rem);
+                                        width: size-sp(64, rem);
+                                        height: size-sp(62, rem);
+                                    }
+                                }
+                                &:hover:after {
+                                    opacity: 0.7;
+                                }
+                                .text {
+                                    position: absolute;
+                                    bottom: size-pc(25, rem);
+                                    left: size-pc(25, rem);
+                                    color: $white__color;
+                                    font-size: size-pc(22, rem);
+                                    letter-spacing: size-pc(2, rem);
+                                    @include sp {
+                                        left: size-sp(55, rem);
+                                        transform: translateY(-50%);
+                                        top: 50%;
+                                        color: #fff;
+                                        font-size: size-sp(35, rem);
+                                        font-weight: 500;
+                                        letter-spacing: size-sp(4, rem);
+                                        bottom: inherit;
+                                        &:before {
+                                            position: absolute;
+                                            transform: translateY(-50%);
+                                            top: 50%;
+                                            left: size-sp(-55, rem);
+                                            width: size-sp(36, rem);
+                                            height: 1px;
+                                            background-color: #fff;
+                                            content: "";
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .primary-btn {
+                    a {
+                        width: size-pc(120, rem);
+                        @include sp {
+                            width: size-sp(605, rem);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    //search
+    .autocomplete-suggestions {
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+        border: 1px solid #999;
+        background: #FFF;
+        cursor: default;
+        overflow: auto;
+        -webkit-box-shadow: 1px 4px 3px rgba(50, 50, 50, 0.64);
+        -moz-box-shadow: 1px 4px 3px rgba(50, 50, 50, 0.64);
+        box-shadow: 1px 4px 3px rgba(50, 50, 50, 0.64);
+        strong {
+            font-weight: bold;
+            color: #000;
+        }
+    }
+    
+    .autocomplete-suggestion {
+        padding: 2px 5px;
+        white-space: nowrap;
+        overflow: hidden;
+    }
+    
+    .autocomplete-no-suggestion {
+        padding: 2px 5px;
+    }
+    
+    .autocomplete-selected {
+        background: #F0F0F0;
+    }
+    
+    .autocomplete-group {
+        padding: 2px 5px;
+        font-weight: bold;
+        font-size: 16px;
+        color: #000;
+        display: block;
+        border-bottom: 1px solid #000;
+        &:hover {
+            background: #F0F0F0;
+        }
+        a:hover {
+            text-decoration: none;
+        }
+    }
+}
+
+
+      
+    
+
+        

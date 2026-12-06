@@ -1,0 +1,1108 @@
+@import 'common';
+@import 'slick';
+.recruit {
+    // recruit top
+    .kv {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: size-pc(678, rem);
+        background: url("../img/recruit/kv_img.png") no-repeat center top / size-pc(1366, rem) auto, url("/img/recruit/kv_bg.png") no-repeat center center / cover;
+        @include sp {
+            min-height: size-sp(889, rem);
+            background: url("../img/recruit/sp_kv_bg.jpg") no-repeat center center / cover;
+        }
+        h2 {
+            width: size-pc(712, rem);
+            @include sp {
+                width: size-sp(576, rem);
+                margin-top: size-sp(-34, rem);
+            }
+        }
+    }
+    .section {
+        &__message {
+            background: url("../img/recruit/message_bg.jpg") no-repeat center center / cover;
+            color: #fff;
+            padding: size-pc(118, rem) 0 size-pc(132, rem);
+            overflow: hidden;
+            @include sp {
+                background-image: url("/img/recruit/sp_message_bg.jpg");
+                padding: size-sp(104, rem) 0 size-sp(107, rem);
+            }
+            .primary__title {
+                margin-bottom: size-pc(50, rem);
+                @include sp {
+                    margin-bottom: size-sp(108, rem);
+                }
+                &--en {
+                    color: rgba(255, 255, 255, 0.4);
+                    left: size-pc(-61, rem);
+                    @include sp {
+                        left: size-sp(-36, rem);
+                        top: size-sp(-26, rem);
+                    }
+                }
+                &--jp {
+                    color: #fff;
+                    font-size: size-pc(34, rem);
+                    line-height: size-pc(60, rem);
+                    @include sp {
+                        font-size: size-sp(44, rem);
+                        line-height: size-sp(65, rem);
+                    }
+                }
+            }
+            &--txt {
+                margin-bottom: size-pc(69, rem);
+                @include sp {
+                    font-size: size-sp(32, rem);
+                    line-height: size-sp(70, rem);
+                    margin: 0 0 size-sp(72, rem) size-sp(15, rem);
+                }
+                p + p {
+                    padding-top: size-pc(30, rem);
+                    @include sp {
+                        padding-top: size-sp(70, rem);
+                    }
+                }
+            }
+            &--sign {
+                font-size: size-pc(27, rem);
+                font-weight: 500;
+                @include sp {
+                    font-size: size-sp(43, rem);
+                    padding-left: size-sp(15, rem);
+                    padding: 0 0 size-sp(126, rem) size-sp(15, rem);
+                }
+            }
+            &--img {
+                position: absolute;
+                top: size-pc(214, rem);
+                right: size-pc(-203, rem);
+                width: size-pc(636, rem);
+                @include sp {
+                    position: static;
+                    width: size-sp(636, rem);
+                    margin-left: size-sp(74, rem);
+                }
+            }
+        }
+        &__banner {
+            margin: size-pc(133, rem) 0 size-pc(94, rem);
+            padding-bottom: size-pc(117, rem);
+            position: relative;
+            @include sp {
+                margin: size-sp(92, rem) 0 size-sp(116, rem);
+                padding-bottom: 0;
+            }
+            &:before {
+                position: absolute;
+                top: size-pc(82, rem);
+                bottom: 0;
+                left: 0;
+                right: calc(50% - 37.5rem);
+                background-color: #EDF7FF;
+                content: "";
+                @include sp {
+                    top: size-sp(105, rem);
+                    right: size-sp(160, rem);
+                }
+            }
+            ul {
+                display: flex;
+                flex-wrap: wrap;
+                flex: 0 0 size-pc(334, rem);
+                justify-content: space-between;
+                @include sp {
+                    flex-direction: column;
+                    flex: size-sp(622, rem);
+                }
+                li {
+                    position: relative;
+                    width: size-pc(334, rem);
+                    @include sp {
+                        width: size-sp(622, rem);
+                        margin-bottom: size-sp(94, rem);
+                    }
+                    .btn {
+                        position: absolute;
+                        bottom: size-pc(-15, rem);
+                        right: size-pc(-15, rem);
+                        background-color: #0D33E0;
+                        display: flex;
+                        align-items: center;
+                        width: size-pc(255, rem);
+                        height: size-pc(81, rem);
+                        color: #fff;
+                        font-size: size-pc(24, rem);
+                        font-weight: 500;
+                        padding-left: size-pc(26, rem);
+                        transition: opacity 0.3s ease;
+                        @include sp {
+                            bottom: size-sp(-19, rem);
+                            right: size-sp(-48, rem);
+                            width: size-sp(500, rem);
+                            height: size-sp(140, rem);
+                            font-size: size-sp(38, rem);
+                            padding-left: size-sp(34, rem);
+                        }
+                        &:after {
+                            background: url("../img/common/btn_icon1_white.svg") no-repeat center center / 98% auto;
+                            position: absolute;
+                            top: 50%;
+                            right: size-pc(20, rem);
+                            transform: translateY(-50%);
+                            width: size-pc(38, rem);
+                            height: size-pc(38, rem);
+                            border-radius: 50%;
+                            content: "";
+                            @include sp {
+                                width: size-sp(62, rem);
+                                height: size-sp(62, rem);
+                                right: size-sp(32, rem);
+                            }
+                        }
+                    }
+                    a:hover .btn{
+                        opacity: 0.7;
+                    }
+                }
+            }
+        }
+    }
+
+    //recruit details
+    &__details {
+        .heading {
+            display: flex;
+            height: size-pc(300, rem);
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: size-pc(32, rem);
+            font-weight: 700;
+            @include sp {
+                height: size-sp(274, rem);
+                font-size: size-sp(48, rem);
+            }
+        }
+        .section {
+            &__message {
+                margin: size-pc(18, rem) 0 size-pc(127, rem);
+                padding: size-pc(180, rem) 0 size-pc(116, rem);
+                position: relative;
+                overflow: hidden;
+                @include sp {
+                    margin: size-sp(84, rem) 0 size-sp(152, rem);
+                    padding: size-sp(259, rem) 0 size-sp(132, rem);
+                    background: url("../img/recruit/share/sp_message_bg.jpg") no-repeat center center / cover;
+                    .primary__title--en {
+                        top: size-sp(-26, rem);
+                    }
+                }
+                &:before {
+                    position: absolute;
+                    top: size-pc(19, rem);
+                    left: 0;
+                    bottom: size-pc(16, rem);
+                    right: 50%;
+                    margin-right: size-pc(-540, rem);
+                    background: url("../img/recruit/share/message_bg.png") no-repeat center center / cover;
+                    content: "";
+                    @include sp {
+                        display: none;
+                    }
+                }
+                &:after {
+                    position: absolute;
+                    top: 0;
+                    left: 50%;
+                    width: size-pc(625, rem);
+                    height: size-pc(935, rem);
+                    margin-left: size-pc(77, rem);
+                    background: url("../img/recruit/share/message_deco.png") no-repeat left top;
+                    content: "";
+                    @include sp {
+                        background-image: url("/img/recruit/share/sp_message_deco.png");
+                        width: size-sp(339, rem);
+                        height: size-sp(1860, rem);
+                        margin-left: 0;
+                        top: size-sp(434, rem);
+                        right: size-sp(-42, rem);
+                        left: inherit;
+                    }
+                }
+                .primary__title {
+                    &--en {
+                        font-size: size-pc(69, rem);
+                        @include font-en-extra-light();
+                        left: 0;
+                        top: size-sp(-20, rem);
+                        opacity: 1;
+                        @include sp {
+                            font-size: size-sp(98, rem);
+                            top: size-sp(-110, rem);
+                        }
+                    }
+                }
+                h3 {
+                    font-size: size-pc(26, rem);
+                    line-height: size-pc(50, rem);
+                    color: $blue__color;
+                    font-weight: 500;
+                    padding: size-pc(59, rem) 0 size-pc(39, rem);
+                    @include sp {
+                        font-size: size-sp(41, rem);
+                        line-height: size-sp(62, rem);
+                        padding: size-sp(71, rem) size-sp(15, rem) size-sp(87, rem);
+                    }
+                }
+                &--txt {
+                    width: size-pc(863, rem);
+                    @include sp {
+                        font-size: size-sp(32, rem);
+                        line-height: size-sp(70, rem);
+                        padding: 0 size-sp(15, rem);
+                        width: auto;
+                    }
+                    p + p {
+                        padding-top: size-pc(30, rem);
+                        @include sp {
+                            padding-top: size-sp(71, rem);
+                        }
+                    }
+                }
+            }
+            &__about {
+                overflow-x: hidden;
+                padding-bottom: size-pc(98, rem);
+                @include sp {
+                    padding-bottom: size-sp(87, rem);
+                }
+                h2 {
+                    margin-bottom: size-pc(109, rem);
+                    @include sp {
+                        margin-bottom: size-sp(72, rem);
+                    }
+                }
+                &--item {
+                    display: flex;
+                    margin-bottom: size-pc(98, rem);
+                    flex-direction: row-reverse;
+                    @include sp {
+                        flex-direction: column;
+                        margin-bottom: size-sp(102, rem);
+                    }
+                    &-info {
+                        width: size-pc(544, rem);
+                        @include sp {
+                            width: size-sp(606, rem);
+                            margin: size-sp(41, rem) 0 0 size-sp(32, rem);
+                        }
+                        .num {
+                            font-size: size-pc(26, rem);
+                            @include font-en-medium();
+                            position: relative;
+                            color: $blue__color;
+                            letter-spacing: size-pc(2, rem);
+                            padding-top: size-pc(3, rem);
+                            @include sp {
+                                font-size: size-sp(28, rem);
+                                padding-top: 0;
+                            }
+                            &:after {
+                                position: absolute;
+                                top: 50%;
+                                transform: translateY(-50%);
+                                left: size-pc(43, rem);
+                                width: size-pc(87, rem);
+                                height: 1px;
+                                background-color: $blue__color;
+                                content: "";
+                                @include sp {
+                                    width: size-sp(306, rem);
+                                    left: size-sp(53, rem);
+                                }
+                            }
+                        }
+                        dl {
+                            @include sp {
+                                line-height: size-sp(52, rem);
+                                letter-spacing: 0.6px;
+                            }
+                            dt {
+                                font-size: size-pc(26, rem);
+                                font-weight: 500;
+                                line-height: size-pc(40, rem);
+                                padding: size-pc(18, rem) 0 size-pc(20, rem);
+                                @include sp {
+                                    font-size: size-sp(40, rem);
+                                    line-height: size-sp(60, rem);
+                                    padding: size-sp(17, rem) 0 size-sp(21, rem);
+                                    letter-spacing: size-sp(2, rem);
+                                }
+                            }
+                        }
+                    }
+                    &-img {
+                        width: size-pc(696, rem);
+                        margin-right: size-pc(-226, rem);
+                        margin-left: size-pc(67, rem);
+                        @include sp {
+                            width: size-sp(680, rem);
+                            margin-right: 0;
+                            margin-left: size-sp(32, rem);
+                        }
+                    }
+                    &:nth-child(odd) {
+                        flex-direction: inherit;
+                        @include sp {
+                            flex-direction: column;
+                        }
+                        .section__about--item-img {
+                            margin-left: size-pc(-226, rem);
+                            margin-right: size-pc(67, rem);
+                            @include sp {
+                                margin-left: size-sp(-40, rem);
+                                margin-right: 0;
+                            }
+                        }
+                    }
+                }
+                &--btn {
+                    text-align: center;
+                    background-color: #EDF7FF;
+                    padding: size-pc(59, rem) 0 size-pc(55, rem);
+                    @include sp {
+                        padding: size-sp(79, rem) 0 size-sp(89, rem);
+                    }
+                    &-txt {
+                        font-size: size-pc(18, rem);
+                        font-weight: 500;
+                        padding-bottom: size-pc(18, rem);
+                        @include sp {
+                            font-size: size-pc(30, rem);
+                            line-height: size-pc(50, rem);
+                            padding-bottom: size-sp(37, rem);
+                        }
+                    }
+                    .primary-btn {
+                        a {
+                            width: size-pc(300, rem);
+                            padding-left: 0;
+                            padding-right: 0;
+                            text-align: center;
+                            @include sp {
+                                width: size-sp(606, rem);
+                            }
+                        }
+                    }
+                }
+            }
+            &__staff {
+                margin-bottom: size-pc(82, rem);
+                position: relative;
+                @include sp {
+                    margin-bottom: size-sp(205, rem);
+                }
+                h2 {
+                    margin-bottom: size-pc(72, rem);
+                    @include sp {
+                        margin-bottom: size-sp(58, rem);
+                    }
+                }
+                .primary-btn {
+                    position: absolute;
+                    top: size-pc(-5, rem);
+                    left: 50%;
+                    margin-left: size-pc(260, rem);
+                    @include sp {
+                        position: static;
+                        margin-left: size-sp(-33, rem);
+                        margin-top: size-sp(52, rem);
+                    }
+                    a {
+                        padding-left: size-pc(10, rem);
+                        padding-right: size-pc(42, rem);
+                        @include sp {
+                            padding-left: 0;
+                            padding-right: 0;
+                            width: size-sp(606, rem);
+                        }
+                    }
+                }
+                .slider {
+                    position: relative;
+                    left: 50%;
+                    margin-left: size-pc(-505, rem);
+                    width: size-pc(1000, rem);
+                    @include sp {
+                        left: 0;
+                        margin-left: size-sp(124, rem);
+                        width: auto;
+                    }
+                    &:after {
+                        position: absolute;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        left: size-pc(850, rem);
+                        content: "";
+                        background: url("../img/recruit/share/bg-shadow.png") no-repeat left top / cover;
+                        pointer-events: none;
+                        @include sp {
+                            background-image: url("/img/recruit/share/sp_bg_shadow.png");
+                            left: size-sp(288, rem);
+                        }
+                    }
+                    &__item {
+                        width: size-pc(234, rem);
+                        text-align: center;
+                        margin: 0 size-pc(11, rem);
+                        @include sp {
+                            width: size-sp(359, rem);
+                            margin: 0 size-sp(17, rem);
+                        }
+                        dl {
+                            dt {
+                                line-height: size-pc(24, rem);
+                                padding: size-pc(12, rem) 0 size-pc(4, rem);
+                                color: $blue__color;
+                                @include sp {
+                                    font-size: size-sp(30, rem);
+                                    line-height: size-sp(44, rem);
+                                    padding: size-sp(18, rem) 0 size-sp(12, rem);
+                                }
+                            }
+                            dd {
+                                font-size: size-pc(18, rem);
+                                @include sp {
+                                    font-size: size-sp(36, rem);
+                                }
+                            }
+                        }
+                    }
+                    .slick-prev, .slick-next {
+                        width: size-sp(55, rem);
+                        height: size-sp(55, rem);
+                        bottom: inherit;
+                        top: 50%;
+                        margin-top: size-sp(-70, rem);
+                        border-radius: 50%;
+                        @include sp {
+                            width: size-sp(62, rem);
+                            height: size-sp(62, rem);
+                            top: size-sp(142, rem);
+                            margin-top: 0;
+                        }
+                    }
+                    .slick-next {
+                        background: url("../img/common/btn_icon1.svg") no-repeat center top / 100% auto;
+                        left: size-pc(1030, rem);
+                        top: 58%;
+                        @include sp {
+                            left: inherit;
+                            right: size-sp(40, rem);
+                            top: size-sp(174, rem);
+                        }
+                    }
+                    .slick-prev {
+                        background: url("../img/common/btn_icon1.svg") no-repeat center top / 100% auto;
+                        left: size-sp(-95, rem);
+                        transform: rotate(180deg);
+                        @include sp {
+                            left: size-sp(-84, rem);
+                        }
+                    }
+                }
+                &--list {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    @include sp {
+                        flex-direction: column;
+                    }
+                    li {
+                        width: size-pc(350, rem);
+                        margin-bottom: size-pc(15, rem);
+                        position: relative;
+                        @include sp {
+                            width: size-sp(670, rem);
+                            margin-bottom: size-sp(67, rem);
+                        }
+                        .text {
+                            position: absolute;
+                            bottom: size-pc(16, rem);
+                            left: size-pc(96, rem);
+                            font-size: size-pc(18, rem);
+                            line-height: size-pc(47, rem);
+                            color: #fff;
+                            font-weight: 500;
+                            letter-spacing: size-pc(2, rem);
+                            @include sp {
+                                font-size: size-sp(36, rem);
+                                bottom: size-sp(45, rem);
+                                left: size-sp(192, rem);
+                            }
+                        }
+                    }
+                }
+            }
+            &__employmentinfo {
+                background-color: #F7F9FA;
+                padding: size-pc(60, rem) 0 size-pc(75, rem);
+                @include sp {
+                    padding: size-sp(120, rem) 0 size-sp(53, rem);
+                }
+                h2 {
+                    margin-bottom: size-pc(84, rem);
+                    @include sp {
+                        margin-bottom: size-pc(104, rem);
+                    }
+                }
+                .toggle {
+                    border: 2px solid $blue__color;
+                    border-radius: size-pc(15, rem);
+                    margin-bottom: size-pc(22, rem);
+                    @include sp {
+                        border-width: size-sp(4, rem);
+                        margin-bottom: size-sp(26, rem);
+                    }
+                    &-link {
+                        font-size: size-pc(20, rem);
+                        color: $blue__color;
+                        padding: size-pc(23, rem) 0 size-pc(18, rem) size-pc(24, rem);
+                        cursor: pointer;
+                        font-weight: 500;
+                        position: relative;
+                        @include sp {
+                            padding: size-sp(31, rem) 0 size-sp(31, rem) size-sp(24, rem);
+                            font-size: size-pc(36, rem);
+                        }
+                        &:after {
+                            position: absolute;
+                            top: size-pc(30, rem);
+                            right: size-pc(15, rem);
+                            background: url("../img/recruit/share/arrow_icon.png") no-repeat center center / 100% auto;
+                            width: size-pc(20, rem);
+                            height: size-pc(10, rem);
+                            content: "";
+                            transition: all 0.5s ease;
+                            @include sp {
+                                width: size-sp(40, rem);
+                                height: size-sp(20, rem);
+                                top: size-sp(46, rem);
+                                right: size-sp(29, rem);
+                            }
+                        }
+                    }
+                    &-main {
+                        padding: size-pc(20, rem) size-pc(44, rem) size-pc(29, rem) size-pc(57, rem);
+                        display: none;
+                        background-color: #EDF7FF;
+                        border-bottom-left-radius: size-pc(15, rem);
+                        border-bottom-right-radius: size-pc(15, rem);
+                        @include sp {
+                            padding: size-sp(12, rem) size-sp(27, rem) size-sp(15, rem);
+                        }
+                    }
+                    &.active {
+                        .toggle-link:after {
+                            transform: rotate(180deg)
+                        }
+                    }
+                    &.info1 {
+                        dl {
+                            border-bottom: 2px solid #D0E8FC;
+                            padding: size-pc(18, rem) 0;
+                            display: flex;
+                            line-height: size-pc(25, rem);
+                            @include sp {
+                                border-width: size-sp(4, rem);
+                                padding: size-sp(24, rem) 0;
+                                flex-direction: column;
+                                line-height: size-sp(47, rem);
+                            }
+                            &:last-child {
+                                border-bottom: none;
+                            }
+                            dt {
+                                font-weight: 500;
+                                color: $blue__color;
+                                width: size-pc(137, rem);
+                                padding: 0 size-pc(52, rem) 0 size-pc(21, rem);
+                                @include sp {
+                                    padding: 0 0 size-sp(4, rem) 0;
+                                    font-size: size-sp(30, rem);
+                                    width: auto;
+                                }
+                            }
+                            dd {
+                                width: size-pc(749, rem);
+                                @include sp {
+                                    width: auto;
+                                }
+                            }
+                        }
+                    }
+                    &.info3 {
+                        .toggle-main {
+                            padding-top: size-pc(52, rem);
+                            padding-bottom: size-pc(52, rem);
+                            dl {
+                                display: flex;
+                                align-items: center;
+                                margin-bottom: size-pc(40, rem);
+                                position: relative;
+                                border: 1px solid $blue__color;
+                                background-color: #fff;
+                                border-radius: size-pc(10, rem);
+                                z-index: 1;
+                                @include sp {
+                                    margin-bottom: size-sp(72, rem);
+                                    flex-direction: column;
+                                    border-radius: size-sp(5, rem);
+                                }
+                                &:after {
+                                    position: absolute;
+                                    bottom: size-pc(-25, rem);
+                                    left: size-pc(37, rem);
+                                    background: url("../img/recruit/share/arrow_icon.png") no-repeat center center / 100% auto;
+                                    width: size-pc(20, rem);
+                                    height: size-pc(10, rem);
+                                    content: "";
+                                    transition: all 0.5s ease;
+                                    @include sp {
+                                        width: size-sp(32, rem);
+                                        height: size-sp(16, rem);
+                                        bottom: size-sp(-43, rem);
+                                        left: 50%;
+                                        transform: translateX(-50%);
+                                    }
+                                }
+                                &:before {
+                                    position: absolute;
+                                    top: 0;
+                                    left: size-sp(-1, rem);
+                                    bottom: 0;
+                                    width: size-pc(243, rem);
+                                    background-color: $blue__color;
+                                    content: "";
+                                    z-index: -1;
+                                    border-top-left-radius: size-pc(10, rem);
+                                    border-bottom-left-radius: size-pc(10, rem);
+                                    @include sp {
+                                        top: 0;
+                                        bottom: inherit;
+                                        height: size-sp(91, rem);
+                                        width: size-sp(606, rem);
+                                        border-top-left-radius: size-pc(5, rem);
+                                        border-bottom-left-radius: size-pc(5, rem);
+                                    }
+                                }
+                                &:last-child {
+                                    margin-bottom: 0;
+                                    &::after {
+                                        display: none;
+                                    }
+                                }
+                                &.only-left {
+                                    width: size-pc(241, rem);
+                                    @include sp {
+                                        width: size-sp(606, rem);
+                                    }
+                                    &:before {
+                                        border-top-right-radius: size-pc(10, rem);
+                                        border-bottom-right-radius: size-pc(10, rem);
+                                        @include sp {
+                                            border-top-right-radius: size-pc(5, rem);
+                                            border-bottom-right-radius: size-pc(5, rem);
+                                        }
+                                    }
+                                }
+                                dt {
+                                    width: size-pc(243, rem);
+                                    color: #fff;
+                                    display: flex;
+                                    align-items: center;
+                                    font-size: size-pc(18, rem);
+                                    font-weight: 500;
+                                    padding: size-pc(15, rem) 0;
+                                    @include sp {
+                                        width: size-sp(606, rem);
+                                        font-size: size-sp(30, rem);
+                                        padding: size-sp(20, rem) 0;
+                                    }
+                                    .number {
+                                        width: size-pc(35, rem);
+                                        height: size-pc(35, rem);
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;
+                                        background: #fff;
+                                        border-radius: 50%;
+                                        color: $blue__color;
+                                        margin: 0 size-pc(15, rem) 0 size-pc(30, rem);
+                                        @include sp {
+                                            width: size-sp(51, rem);
+                                            height: size-sp(51, rem);
+                                        }
+                                    }
+                                }
+                                dd {
+                                    display: flex;
+                                    align-items: center;
+                                    width: size-pc(743, rem);
+                                    font-size: size-pc(14, rem);
+                                    line-height: size-pc(25, rem);
+                                    color: $blue__color;
+                                    padding: size-pc(10, rem) size-pc(30, rem);
+                                    @include sp {
+                                        width: size-sp(606, rem);
+                                        font-size: size-sp(28, rem);
+                                        line-height: size-sp(52, rem);
+                                        padding-top: size-sp(29, rem);
+                                        padding-bottom: size-sp(29, rem);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    &.info4 {
+                        a {
+                            font-size: size-pc(20, rem);
+                            color: $blue__color;
+                            display: flex;
+                            padding: size-pc(23, rem) 0 size-pc(18, rem) size-pc(24, rem);
+                            width: calc(100% - 1.5rem);
+                            font-weight: 500;
+                            position: relative;
+                            text-decoration: none;
+                            transition: opacity 0.3s ease;
+                            &:hover {
+                                opacity: 0.7;
+                                text-decoration: none;
+                            }
+                            @include sp {
+                                padding: size-sp(31, rem) 0 size-sp(31, rem) size-sp(24, rem);
+                                font-size: size-pc(36, rem);
+                            }
+                            &:after {
+                                position: absolute;
+                                top: size-pc(30, rem);
+                                right: size-pc(15, rem);
+                                background: url("../img/recruit/share/arrow_icon.png") no-repeat center center / 100% auto;
+                                width: size-pc(20, rem);
+                                height: size-pc(10, rem);
+                                content: "";
+                                transform: rotate(-90deg);
+                                // transition: all 0.5s ease;
+                                @include sp {
+                                    width: size-sp(40, rem);
+                                    height: size-sp(20, rem);
+                                    top: size-sp(46, rem);
+                                    right: 0;
+                                }
+                            }
+                            &:before {
+                                position: absolute;
+                                top: 50%;
+                                transform: translateY(-50%);
+                                right: size-pc(53, rem);
+                                background: url("../img/recruit/share/link-icon.png") no-repeat center center / 100% auto;
+                                width: size-pc(18, rem);
+                                height: size-pc(18, rem);
+                                content: "";
+                                @include sp {
+                                    right: size-sp(60, rem);
+                                    width: size-sp(35, rem);
+                                    height: size-sp(35, rem);
+                                }
+                            }
+                        }
+                    }
+                    &.info5 {
+                        .toggle-main {
+                            padding-top: size-pc(52, rem);
+                            padding-bottom: size-pc(42, rem);
+                        }
+                        .toggle2 {
+                            background-color: #fff;
+                            border-radius: size-pc(10, rem);
+                            margin-bottom: size-pc(10, rem);
+                            color: $blue__color;
+                            &-link {
+                                padding: size-pc(23, rem) 0;
+                                display: flex;
+                                align-items: center;
+                                position: relative;
+                                cursor: pointer;
+                                @include sp {
+                                    padding: size-sp(28, rem) size-sp(88, rem) size-sp(28, rem) 0;
+                                    align-items: inherit;
+                                }
+                                &:after {
+                                    background: url("../img/recruit/share/plus_icon.png") no-repeat center center / 100% auto;
+                                    position: absolute;
+                                    top: size-pc(25, rem);
+                                    right: size-pc(25, rem);
+                                    width: size-pc(25, rem);
+                                    height: size-pc(27, rem);
+                                    content: "";
+                                    @include sp {
+                                        top: size-sp(24, rem);
+                                        right: size-sp(18, rem);
+                                        width: size-sp(48, rem);
+                                        height: size-sp(48, rem);
+                                    }
+                                }
+                                .q {
+                                    @include font-en-light();
+                                    font-size: size-pc(24, rem);
+                                    padding: 0 size-pc(40, rem) 0 size-pc(20, rem);
+                                    @include sp {
+                                        font-size: size-sp(40, rem);
+                                        padding: 0 size-sp(32, rem) 0 size-sp(20, rem);
+                                    }
+                                }
+                                .text {
+                                    font-size: size-pc(18, rem);
+                                    line-height: size-pc(25, rem);
+                                    font-weight: 500;
+                                    @include sp {
+                                        font-size: size-sp(30, rem);
+                                        line-height: size-sp(48, rem);
+                                    }
+                                }
+                            }
+                            &-main {
+                                display: none;
+                                padding: size-pc(20, rem) 0 size-pc(23, rem);
+                                margin: 0 size-pc(70, rem) 0 size-pc(86, rem);
+                                border-top: 1px solid $line__color;
+                                dl {
+                                    display: flex;
+                                    line-height: size-pc(25, rem);
+                                    @include sp {
+                                        line-height: size-sp(52, rem);
+                                        dd {
+                                            width: size-sp(400, rem);
+                                        }
+                                    }
+                                    dt {
+                                        @include font-en-light();
+                                        font-size: size-pc(18, rem); 
+                                        width: size-pc(40, rem);
+                                        @include sp {
+                                            font-size: size-sp(28, rem);
+                                            width: size-sp(50, rem);
+                                        }
+                                    }
+                                }
+                            }
+                            &.active {
+                                .toggle2-link:after {
+                                    background-image: url("../img/recruit/share/less_icon.png");
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            &__position {
+                background: url("../img/recruit/share/position_bg.jpg") no-repeat center center / cover;
+                padding: size-pc(45, rem) 0 size-pc(69, rem);
+                margin-bottom: size-pc(105, rem);
+                @include sp {
+                    padding: size-sp(157, rem) 0 size-sp(121, rem);
+                    margin-bottom: size-sp(170, rem);
+                }
+                .primary__title {
+                    margin-bottom: size-pc(51, rem);
+                    z-index: 1;
+                    @include sp {
+                        margin: 0 0 size-sp(108, rem) size-sp(29, rem);
+                    }
+                    &--jp {
+                        color: #fff;
+                    }
+                    &--en {
+                        color: #189CD3;
+                        opacity: 0.35;
+                        z-index: -1;
+                        @include sp {
+                            font-size: size-sp(120, rem);
+                            top: size-sp(-151, rem);
+                            left: size-sp(-29, rem);
+                        }
+                    }
+                }
+                ul {
+                    display: flex;
+                    flex-wrap: wrap;
+                    flex: 0 0 size-pc(334, rem);
+                    margin: 0 size-pc(8, rem);
+                    justify-content: space-between;
+                    @include sp {
+                        flex-direction: column;
+                        flex: size-sp(638, rem);
+                        margin-top: 0 size-sp(15, rem);
+                    }
+                    li {
+                        width: size-pc(334, rem);
+                        height: size-pc(128, rem);
+                        position: relative;
+                        z-index: 1;
+                        @include sp {
+                            width: size-sp(638 ,rem);
+                            height: size-sp(255, rem);
+                            margin-bottom: size-sp(78, rem);
+                        }
+                        &:before {
+                            position: absolute;
+                            top: size-pc(-8, rem);
+                            left: size-pc(-8, rem);
+                            right: 0;
+                            bottom: 0;
+                            content: "";
+                            background-color: #C7CFF1;
+                            z-index: -1;
+                            @include sp {
+                                top: size-sp(-15, rem);
+                                left: size-sp(-15, rem);
+                            }
+                        }
+                        &:after {
+                            position: absolute;
+                            bottom: size-pc(-8, rem);
+                            right: size-pc(-8, rem);
+                            top: 0;
+                            left: 0;
+                            content: "";
+                            background-color: #C7CFF1;
+                            z-index: -1;
+                            @include sp {
+                                bottom: size-sp(-15, rem);
+                                right: size-sp(-15, rem);
+                            }
+                        }
+                        .bg {
+                            background-color: #fff;
+                            display: flex;
+                            width: 100%;
+                            height: 100%;
+                            position: relative;
+                        }
+                        .text {
+                            font-size: size-pc(24, rem);
+                            line-height: size-pc(65, rem);
+                            font-weight: 500;
+                            padding: size-pc(10, rem) 0 0 size-pc(17, rem);
+                            @include sp {
+                                font-size: size-sp(48, rem);
+                                line-height: size-sp(68, rem);
+                                padding: size-sp(53, rem) 0 0 size-sp(37, rem);
+                                letter-spacing: size-sp(-4, rem);
+                            }
+                        }
+                        .viewmore-btn {
+                            position: absolute;
+                            bottom: size-pc(14, rem);
+                            right: size-pc(13, rem);
+                            @include sp {
+                                bottom: size-sp(31, rem);
+                                right: size-sp(33, rem);
+                            }
+                        }
+                    }
+                }
+                .primary-btn {
+                    text-align: center;
+                    padding: size-pc(65, rem) 0 0;
+                    @include sp {
+                        padding-top: size-sp(30, rem);
+                    }
+                    a {
+                        background: none;
+                        border: 2px solid #fff;
+                        width: size-pc(327, rem);
+                        padding-left: 0;
+                        padding-right: 0;
+                        text-align: center;
+                        @include sp {
+                            border-width: size-sp(3, rem);
+                            width: size-sp(606, rem);
+                            padding: size-sp(44, rem) 0;
+                            border-radius: size-sp(60, rem);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    //recruit newgrads
+    &__newgrads {
+        .heading {
+            background: url("../img/recruit/newgrads/heading_bg.jpg") no-repeat center center / cover;
+            @include sp {
+                background-image: url("/img/recruit/newgrads/sp_heading_bg.jpg");
+            }
+        }
+    }
+
+    //recruit career
+    &__career {
+        .heading {
+            background: url("../img/recruit/career/heading_bg.jpg") no-repeat center center / cover;
+            @include sp {
+                background-image: url("/img/recruit/career/sp_heading_bg.jpg");
+            }
+        }
+        .section__position {
+            background-image: url("../img/recruit/share/position_bg2.jpg");
+            padding: size-sp(67, rem) 0;
+            @include sp {
+                background-image: url("../img/recruit/share/sp_position_bg2.jpg");
+                padding: size-sp(85, rem) 0;
+            }
+            .primary-btn {
+                padding-top: 0;
+                a {
+                    width: size-pc(404, rem);
+                    @include sp {
+                        width: size-sp(606, rem);
+                        line-height: size-sp(42, rem);
+                        border-radius: size-sp(90, rem);
+                        padding: size-sp(30, rem) 0;
+                    }
+                }
+            } 
+        }
+    }
+
+    //recruit career
+    &__barrierfree {
+        .heading {
+            background: url("../img/recruit/barrierfree/heading_bg.jpg") no-repeat center center / cover;
+            @include sp {
+                background-image: url("/img/recruit/barrierfree/sp_heading_bg.jpg");
+            }
+        }
+        .section__position {
+            background-image: url("../img/recruit/share/position_bg2.jpg");
+            padding: size-sp(67, rem) 0;
+            @include sp {
+                background-image: url("../img/recruit/share/sp_position_bg2.jpg");
+                padding: size-sp(85, rem) 0;
+            }
+            .primary-btn {
+                padding-top: 0;
+            } 
+        }
+    }
+}
+
+
+

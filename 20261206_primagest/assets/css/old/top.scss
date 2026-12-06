@@ -1,0 +1,814 @@
+@import 'common';
+@import 'slick';
+.top {
+    .kv {
+        position: relative;
+        overflow: hidden;
+        .scroll {
+            position: absolute;
+            right: size-pc(49, rem);
+            bottom: 0;
+            padding-bottom: size-pc(179, rem);
+            width: size-pc(20, rem);
+            overflow: hidden;
+            @include sp {
+                width: size-sp(31, rem);
+                right: size-sp(26, rem);
+                padding-bottom: size-sp(203, rem);
+            }
+            &__dot {
+                background: url("../img/top/scroll_dot.png") no-repeat center center / 98% auto;
+                width: size-pc(12, rem);
+                height: size-pc(12, rem);
+                position: absolute;
+                top: size-pc(75, rem);
+                left: size-pc(3.5, rem);
+                animation: scroll 1.5s linear infinite;
+                animation-fill-mode: both;
+                @include sp {
+                    width: size-sp(16, rem);
+                    height: size-sp(16, rem);
+                    top: size-sp(100, rem);
+                    left: size-sp(8, rem);
+                    animation: scrollsp 1.5s linear infinite;
+                    animation-fill-mode: both;
+                }
+            }
+            &:before {
+                position: absolute;
+                bottom: 0;
+                left: size-pc(9, rem);
+                width: 1px;
+                height: size-sp(157, rem);
+                background-color: $skyblue__color;
+                content: "";
+                @include sp {
+                    left: size-sp(15, rem);
+                    height: size-sp(185, rem);
+
+                }
+            }
+        }
+        #canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+            height: size-pc(678, rem);
+            @include sp {
+                height: size-pc(1214, rem);
+            }
+        }
+        &__inner {
+            position: relative;
+            min-height: size-pc(678, rem);
+            width: size-pc(1200, rem);
+            margin: 0 auto;
+            @include sp {
+                width: auto;
+                min-height: size-sp(1214, rem);
+            }
+        }
+        &__info {
+            position: absolute;
+            top: size-pc(310, rem);
+            left: 0;
+            @include sp {
+                top: size-sp(609, rem);
+                left: size-sp(57, rem);
+            }
+        }
+        &__title {
+            &--jp {
+                @include font-jp-medium();
+                font-size: size-pc(46, rem);
+                line-height: size-pc(70, rem);
+                letter-spacing: size-pc(4, rem);
+                @include sp {
+                    font-size: size-sp(48, rem);
+                    line-height: size-sp(79, rem);
+                    letter-spacing: szie-sp(5, rem);
+                }
+            }
+            &--en {
+                @include font-en();
+                font-weight: 500;
+                font-style: italic;
+                color: #1893FC;
+                padding: size-pc(14, rem) 0 size-pc(49, rem);
+                letter-spacing: size-pc(1.5, rem);
+                display: block;
+                @include sp {
+                    font-size: size-sp(28, rem);
+                    padding: size-sp(13, rem) 0 size-sp(59, rem);
+                    letter-spacing: size-sp(1.2, rem);
+                }
+            }
+        }
+        &__btn {
+            a {
+                @include font-en-light();
+                width: size-pc(160, rem);
+                @include sp {
+                    width: size-sp(394, rem);
+                    font-size: size-sp(32, rem);
+                    padding-top: size-sp(45, rem);
+                    padding-bottom: size-sp(45, rem);
+                    padding-left: size-sp(68, rem);
+                    border-radius: size-sp(60, rem);
+                }
+            }
+        }
+    }
+    .section {
+        &__service {
+            background-color: #00198B;
+            padding: size-pc(132, rem) 0 size-pc(73, rem);
+            color: #fff;
+            @include sp {
+                padding: size-sp(246, rem) 0 size-sp(160, rem);
+                .inner {
+                    margin: 0;
+                }
+            }
+            .primary__title {
+                padding-top: size-pc(54, rem);
+                margin-bottom: size-pc(52, rem);
+                @include sp {
+                    margin: 0 0 size-sp(42, rem) size-sp(56, rem);
+                }
+                &--en {
+                    color: #fff;
+                    font-size: 69px;
+                    top: -20px;
+                    left: 0;
+                    opacity: 1;
+                    @include sp {
+                        font-size: size-sp(115, rem);
+                        line-height: size-sp(130, rem);
+                        top: size-sp(-110, rem);
+                    }
+                }
+                &--jp {
+                    @include font-jp();
+                    color: #fff;
+                    font-size: size-pc(18, rem);
+                    line-height: size-pc(36, rem);
+                    letter-spacing: size-pc(2, rem);
+                    @include sp {
+                        font-size: size-sp(32, rem);
+                        line-height: size-sp(66, rem);
+                        padding-left: 0;
+                        letter-spacing: size-sp(2, rem);
+                    }
+                }
+            }
+            &--list {
+                display: flex;
+                flex-wrap: wrap;
+                flex: 0 0 size-pc(330, rem);
+                justify-content: space-between;
+                @include sp {
+                    display: inherit;
+                    margin-left: size-sp(72, rem);
+                    .slick-prev, .slick-next {
+                        width: size-sp(70, rem);
+                        height: size-sp(90, rem);
+                        bottom: inherit;
+                        top: 50%;
+                        margin-top: size-sp(-42, rem);
+                    }
+                    .slick-next {
+                        background: url("../img/common/slider_next_white.svg") no-repeat center top / 100% auto;
+                        right: size-sp(5, rem);
+                    }
+                    .slick-prev {
+                        background: url("../img/common/slider_prev_white.svg") no-repeat center top / 100% auto;
+                        left: size-sp(-75, rem);
+                    }
+                    .slick-dots {
+                        bottom: size-sp(-65, rem);
+                        text-align: left;
+                        li {
+                            margin: 0 size-sp(7, rem) 0 0;
+                            button {
+                                width: size-sp(95, rem);
+                                height: size-sp(6, rem);
+                                background-color: #6473B8;
+                                border-radius: 0;
+                            }
+                            &.slick-active {
+                                button {
+                                    background-color: #fff;
+                                }
+                            }
+                        }
+                    }
+                }
+                &-item {
+                    width: size-pc(330, rem);
+                    background-color: $skyblue__color;
+                    margin-bottom: size-pc(47, rem);
+                    font-size: size-pc(14, rem);
+                    line-height: size-pc(24, rem);
+                    letter-spacing: 1px;
+                    position: relative;
+                    @include sp {
+                        width: size-sp(606, rem);
+                        font-size: size-sp(28, rem);
+                        line-height: size-sp(48, rem);
+                        letter-spacing: size-sp(1, rem);
+                        margin: 0 size-sp(25, rem) size-sp(30, rem);
+                    }
+                    &-title {
+                        position: absolute;
+                        top: size-pc(168, rem);
+                        left: size-pc(30, rem);
+                        font-size: size-pc(24, rem);
+                        font-weight: 500;
+                        pointer-events: none;
+                        @include sp {
+                            top: size-sp(230, rem);
+                            left: size-sp(33, rem);
+                            font-size: size-sp(48, rem);
+                            line-height: size-sp(68, rem);
+                        }
+                    }
+                    &-txt {
+                        padding: size-pc(28, rem) 0 size-pc(12, rem) size-pc(30, rem);
+                        letter-spacing: 0.5px;
+                        @include sp {
+                            padding: size-sp(39, rem) 0 size-sp(20, rem) size-sp(32, rem);
+                        }
+                    }
+                    &-btn {
+                        padding: 0 0 size-pc(30, rem) size-pc(30, rem);
+                        @include font-en-light();
+                        a {
+                            text-decoration: underline;
+                        }
+                        @include sp {
+                            font-size: size-sp(30, rem);
+                            padding: 0 0 size-sp(37, rem) size-sp(30, rem);
+                        }
+                    }
+                    &:nth-child(4) {
+                        .section__service--list-item-txt {
+                            padding: size-pc(15, rem) 0 size-pc(10, rem) size-pc(30, rem);
+                        }
+                        .section__service--list-item-btn {
+                            padding-bottom: size-pc(10, rem);
+                        }
+                    }
+                }
+            }
+        }
+        &__case {
+            padding: size-pc(105, rem) 0 size-pc(119, rem);
+            @include sp {
+                padding-bottom: size-sp(140, rem);
+            }
+        }
+        &__solutions {
+            background-color: $background__color1;
+            padding: size-pc(111, rem) 0 size-pc(120, rem);
+            @include sp {
+                padding: size-sp(217, rem) 0 size-sp(126, rem);
+                .primary__title {
+                    &--en {
+                        font-size: size-sp(120, rem);
+                        top: size-sp(-30, rem);
+                    }
+                }
+            }
+            &--txttop {
+                font-size: size-pc(18, rem);
+                line-height: size-pc(36, rem);
+                letter-spacing: size-pc(2, rem);
+                margin: size-pc(35, rem) 0 size-pc(53, rem);
+                @include sp {
+                    font-size: size-sp(32, rem);
+                    line-height: size-sp(66, rem);
+                    letter-spacing: size-sp(3, rem);
+                    margin: size-sp(84, rem) 0 size-sp(85, rem);
+                }
+            }
+            &--list {
+                display: flex;
+                flex-wrap: wrap;
+                flex: 0 size-pc(490, rem);
+                justify-content: space-between;
+                @include sp {
+                    flex: size-sp(670, rem);
+                }
+                li {
+                    width: size-pc(490, rem);
+                    @include sp {
+                        width: size-sp(670, rem);
+                        & + li {
+                            a {
+                                border-top: none;
+                            }
+                        }
+                    }
+                    a {
+                        border-bottom: 1px solid $line__color;
+                        border-top: 1px solid $line__color;
+                        height: size-pc(165, rem);
+                        justify-content: center;
+                        display: flex;
+                        flex-direction: column;
+                        position: relative;
+                        transition: opacity 0.3s ease;
+                        @include sp {
+                            height: size-sp(226, rem);
+                            text-decoration: none;
+                            border-width: size-sp(2, rem);
+                        }
+                        &:after {
+                            background: url("../img/common/btn_icon1.svg") no-repeat center center / 98% auto;
+                            width: size-pc(67, rem);
+                            height: size-pc(67, rem);
+                            content: "";
+                            position: absolute;
+                            top: 50%;
+                            transform: translateY(-50%);
+                            right: 0;
+                            border-radius: 50%;
+                            @include sp {
+                                width: size-sp(100, rem);
+                                height: size-sp(100, rem);
+                            }
+                        }
+                        &:hover {
+                            text-decoration: none;
+                            opacity: 0.7;
+                        }
+                    }
+                }
+                &-en {
+                    display: block;
+                    @include font-en-light();
+                    color: $blue__color;
+                    @include sp {
+                        font-size: size-sp(28, rem);
+                    }
+                }
+                &-jp {
+                    font-size: size-pc(26, rem);
+                    font-weight: 500;
+                    padding-top: size-pc(10, rem);
+                    @include sp {
+                        font-size: size-sp(38, rem);
+                        padding-top: 0;
+                    }
+                }
+            }
+        }
+        &__event {
+            padding: size-pc(111, rem) 0 size-pc(200, rem);
+            @include sp {
+                padding: size-sp(182, rem) 0 size-sp(100, rem);
+                .inner {
+                    margin: 0;
+                }
+            }
+            .primary__title {
+                padding-bottom: size-pc(63, rem);
+                @include sp {
+                    margin-left: size-sp(40, rem);
+                    &--en {
+                        font-size: size-sp(120, rem);
+                        top: size-sp(-29, rem);
+                    }
+                }
+            }
+            &--btn {
+                position: absolute;
+                top: size-pc(39, rem);
+                right: 0;
+                @include sp {
+                    position: static;
+                }
+                a {
+                    width: size-pc(154, rem);
+                    @include sp {
+                        width: size-sp(606, rem);
+                    }
+                }
+            }
+            &--slider {
+                @include sp {
+                    margin: 0 0 size-sp(177, rem) size-sp(40, rem);
+                }
+                .slick-prev, .slick-next {
+                    bottom: size-pc(-110, rem);
+                    width: size-pc(14, rem);
+                    height: size-pc(30, rem);
+                    @include sp {
+                        width: size-sp(16, rem);
+                        height: size-sp(34, rem);
+                    }
+                }
+                .slick-next {
+                    background: url("../img/common/slider_next.svg") no-repeat center top / 100% auto;
+                    right: calc(50% - 10.8125rem);
+                }
+                .slick-prev {
+                    background: url("../img/common/slider_prev.svg") no-repeat center top / 100% auto;
+                    left: calc(50% - 10.8125rem);
+                }
+                .slick-dots {
+                    bottom: size-pc(-83, rem);
+                    @include sp {
+                        bottom: size-sp(-90, rem);
+                    }
+                    li {
+                        margin: 0 size-pc(10, rem);
+                        @include sp {
+                            margin: 0 size-sp(15, rem);
+                        }
+                        button {
+                            height: 12px;
+                            width: 12px;
+                            background: #E2E2E2;
+                            @include sp {
+                                width: size-sp(16, rem);
+                                height: size-sp(16, rem);
+                            }
+                        }
+                        &.slick-active {
+                            button {
+                                background-color: #1D3CC6;
+                            }
+                        }
+                    }
+                }
+                &-item {
+                    width: size-pc(340, rem);
+                    background-color: $background__color1;
+                    margin: 0 size-pc(16, rem);
+                    position: relative;
+                    margin-top: size-pc(33, rem);
+                    @include sp {
+                        width: size-sp(564, rem);
+                        margin: 0 size-sp(20, rem);
+                        a {
+                            text-decoration: none;
+                        }
+                    }
+                    .img {
+                        width: size-pc(340, rem);
+                        height: size-pc(178, rem);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        overflow: hidden;
+                        @include sp {
+                            width: size-pc(564, rem);
+                            height: size-pc(296, rem);
+                        }
+                        img {
+                            width: size-pc(340, rem);
+                            @include sp {
+                                width: size-pc(564, rem);
+                            }
+                        }
+
+                        a {
+                            @include pc {
+                                position: relative;
+                                width: 100%;
+                                height: 100%;
+                                img {
+                                    position: absolute;
+                                    top: 50%;
+                                    left: 50%;
+                                    max-height: 100%;
+                                    max-width: 100%;
+                                    transform: translate(-50%, -50%);
+                                }
+                            }
+                        }
+                    }
+                    .label {
+                        position: absolute;
+                        @include font-jp-medium;
+                        color: #fff;
+                        padding: size-pc(2, rem) size-pc(18, rem);
+                        top: size-pc(-34, rem);
+                        right: 0;
+                        border-radius: size-pc(5, rem) size-pc(5, rem) 0 0;
+                        @include sp {
+                          padding: 0 size-sp(18, rem);
+                          top: auto;
+                          bottom: 100%;
+                          font-size: size-sp(24, rem);
+                          line-height: size-sp(44, rem);
+                          border-radius: size-sp(10, rem) size-sp(10, rem) 0 0;
+                        }
+
+                        &--color01 {
+                          background-color: #3CBEDC;
+                        }
+
+                        &--color02 {
+                          background-color: $blue__color;
+                        }
+
+                        &--color03 {
+                          background-color: #454545;
+                        }
+                    }
+                    .meta__date {
+                        padding: size-pc(17, rem) 0 size-pc(10, rem) size-pc(24, rem);
+                        @include font-en-light();
+                        color: $blue__color;
+                        @include sp {
+                            font-size: size-sp(28, rem);
+                            line-height: size-sp(36, rem);
+                            padding: size-sp(38, rem) 0 size-sp(22, rem) size-sp(32, rem);
+                        }
+                    }
+                    .title {
+                        font-size: size-pc(16, rem);
+                        line-height: size-pc(28, rem);
+                        font-weight: 500;
+                        padding: 0 size-pc(20, rem) 0 size-pc(25, rem);
+                        margin-bottom: size-pc(15, rem);
+                        display: -webkit-box;
+                        -webkit-line-clamp: 3;
+                        -webkit-box-orient: vertical;
+                        overflow: hidden;
+                        text-overflow: ellipsis;
+                        @include sp {
+                            font-size: size-sp(32, rem);
+                            line-height: size-sp(48, rem);
+                            padding: 0 size-sp(25, rem) 0 size-sp(32, rem);
+                            margin-bottom: size-sp(29, rem);
+                        }
+                    }
+                    .info_txt {
+                        font-size: size-pc(14, rem);
+                        line-height: size-pc(24, rem);
+                        padding: 0 0 size-pc(30, rem) size-pc(25, rem);
+                        @include sp {
+                            font-size: size-sp(28, rem);
+                            line-height: size-sp(40, rem);
+                            padding: 0 0 size-sp(45, rem) size-sp(32, rem);
+                        }
+                        p {
+                            display: flex;
+                            &.location {
+                                span + span {
+                                    display: -webkit-box;
+                                    -webkit-line-clamp: 2;
+                                    -webkit-box-orient: vertical;
+                                    overflow: hidden;
+                                    text-overflow: ellipsis;
+                                    width: size-pc(250, rem);
+                                    @include sp {
+                                        width: size-sp(405, rem);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &__news {
+            color: #000000;
+            position: relative;
+            padding: size-pc(115, rem) 0 0;
+            @include sp {
+                padding-top: size-sp(69, rem);
+                .primary__title {
+                    @include sp {
+                        &--en {
+                            font-size: size-sp(120, rem);
+                            top: size-sp(-29, rem);
+                        }
+                    }
+                }
+            }
+            &:before {
+                background-color: $background__color1;
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: calc(50% - 38.3125rem);
+                bottom: size-pc(-300, rem);
+                content: "";
+                @include sp {
+                    background: none;
+                    display: none;
+                }
+            }
+            .viewmore-btn {
+                position: absolute;
+                top: size-pc(-147, rem);
+                right: size-pc(85, rem);
+                @include sp {
+                    position: static;
+                    a {
+                        text-decoration: underline !important;
+                    }
+                }
+            }
+            .tabs {
+                margin-top: size-pc(58, rem);
+                @include sp {
+                    margin: size-sp(76, rem) 0 size-sp(145, rem);
+                    a {
+                        text-decoration: none;
+                    }
+                }
+                &__btn--item {
+                    padding-bottom: size-pc(8, rem);
+                    border-bottom: size-pc(1, rem) solid #C4C4C4;
+                    width: 25%;
+                    @include sp {
+                        padding-bottom: size-sp(16, rem);
+                    }
+                    &.active {
+                        border-width: size-pc(3, rem);
+                        border-color: #1D3CC6;
+                        @include sp {
+                            border-width: size-sp(6, rem);
+                        }
+                        a {
+                            color: #1D3CC6;
+                        }
+                    }
+                }
+                &__main {
+                    margin: size-pc(53, rem) 0 size-pc(120, rem);
+                    @include sp {
+                        margin: size-sp(14, rem) 0 size-sp(80, rem);
+                    }
+                    .news-list {
+                        margin-top: size-pc(55, rem);
+                        @include sp {
+                            margin-top: size-sp(24, rem);
+                        }
+                        &__item {
+                            padding: size-pc(22, rem) 0 size-pc(17, rem);
+                            border-bottom: 1px solid #EAEAEA;
+                            display: flex;
+                            align-items: flex-start;
+                            @include pc {
+                                &:hover {
+                                    text-decoration: none;
+                                    opacity: .8;
+                                }
+                            }
+                            @include sp {
+                                padding: size-sp(39, rem) 0 size-sp(37, rem);
+                                flex-wrap: wrap;
+                            }
+                            span {
+                                display: inline-block;
+                                vertical-align: middle
+                            }
+
+                            .date {
+                                @include font-en-light();
+                                font-size: size-pc(14, rem);
+                                letter-spacing: normal;
+                                line-height: size-pc(26, rem);
+                                color: rgba($color: #244554, $alpha: .5);
+                                width: size-pc(95, rem);
+                                @include sp {
+                                    padding-top: size-sp(5, rem);
+                                    font-size: size-sp(24, rem);
+                                    width: size-sp(137, rem);
+                                    line-height: size-sp(41, rem);
+                                }
+                            }
+
+                            .category {
+                                margin-top: size-pc(2, rem);
+                                margin-right: size-pc(16, rem);
+                                width: size-pc(87, rem);
+                                height: size-pc(26, rem);
+                                border-radius: size-pc(40, rem);
+                                text-align: center;
+                                color: #fff;
+                                font-size: size-pc(12, rem);
+                                line-height: size-pc(26, rem);
+                                @include sp {
+                                    width: size-sp(147, rem);
+                                    height: size-sp(44, rem);
+                                    font-size: size-sp(26, rem);
+                                    line-height: size-sp(44, rem);
+                                }
+                                &--style1 {
+                                    background-color: #189CD3;
+                                }
+                                &--style2 {
+                                    background-color: #1893FC;
+                                }
+                                &--style3 {
+                                    background-color: #1D3CC6;
+                                }
+                            }
+
+                            .desc {
+                                padding-right: size-pc(10,rem);
+                                font-size: size-pc(14, rem);
+                                letter-spacing: normal;
+                                line-height: 2.1428571429;
+                                width: calc(100% - 12.375rem);
+                                @include sp {
+                                    padding-top: size-sp(16, rem);
+                                    padding-right: 0;
+                                    width: 100%;
+                                    font-size: size-sp(28, rem);
+                                    line-height: 1.5714285714;
+                                    img {
+                                        margin-top: size-sp(-13, rem);
+                                        width: size-sp(30, rem);
+                                    }
+                                }
+
+                                img {
+                                    margin-top: size-pc(-5, rem);
+                                }
+                            }
+
+                            &.new {
+                                .desc {
+                                    &:before {
+                                        content: 'NEW';
+                                        margin-right: size-pc(5, rem);
+                                        padding: 0 size-pc(10, rem);
+                                        border: 1px solid #FF2626;
+                                        color: #FF2626;
+                                        @include font-en();
+                                        font-size: size-pc(14, rem);
+                                        line-height: size-pc(18, rem);
+                                        display: inline-block;
+                                        @include sp {
+                                            content: none;
+                                        }
+                                    }
+                                }
+
+                                .category {
+                                    @include sp {
+                                        position: relative;
+                                        &:after {
+                                            content: 'NEW';
+                                            margin-left: size-sp(24, rem);
+                                            padding: 0 size-sp(12, rem);
+                                            border: 1px solid #FF2626;
+                                            color: #FF2626;
+                                            @include font-en();
+                                            font-size: size-sp(26, rem);
+                                            line-height: size-sp(32, rem);
+                                            display: inline-block;
+                                            position: absolute;
+                                            top: size-sp(3, rem);
+                                            left: 100%;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+//animation
+@keyframes scroll {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(9.5rem);
+    }
+}
+
+@keyframes scrollsp {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(11.5rem);
+    }
+}
+
+
+.top .kv #canvas {
+    height: 42.475rem;
+}
+
+.footer__top--nav ul > li ul.footer__nav--lang li {
+    padding-top: 0.9375rem;
+}

@@ -1,0 +1,37 @@
+@import 'common';
+
+.page-404{
+    .main .inner{
+        padding: size-pc(120, rem) 0;
+        text-align: center;
+    }
+    .error--ttl{
+        font-weight: bold;
+        a{
+            color: #d10d0d;
+            text-decoration: underline;
+        }
+    }
+    .error--txt02{
+        margin: size-pc(40, rem) 0;
+    }
+    .error--h2{
+        margin: 0 0 size-pc(40, rem);
+        font-size: size-pc(30, rem);
+    }
+    .error--note{
+        color: #d10d0d;
+    }
+    @include sp {
+        .main .inner{
+            padding: size-sp(120, rem) 0;
+        }
+        .error--txt02{
+            margin: size-sp(40, rem) 0;
+        }
+        .error--h2{
+            margin: 0 0 size-sp(40, rem);
+            font-size: size-sp(50, rem);
+        }
+    }
+}

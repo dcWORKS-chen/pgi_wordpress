@@ -1,0 +1,556 @@
+@import 'common';
+
+.section {
+  .primary-btn {
+    &--blue {
+      text-align: center;
+
+      a {
+        // padding-top: size-sp(35, rem);
+        // padding-bottom: size-sp(35, rem);
+        @include sp {
+          padding-top: size-sp(45, rem);
+          padding-bottom: size-sp(47, rem);
+          border-radius: size-sp(70, rem);
+        }
+      }
+    }
+  }
+  &__event-detail-ttl {
+    margin-top: size-pc(72, rem);
+    @include sp {
+      margin-top: size-sp(80, rem);
+    }
+    .inner {
+      position: relative;
+    }
+    .category {
+      padding: size-pc(9, rem) size-pc(20, rem);
+      color: #fff;
+      line-height: 1;
+      background-color: #1D3CC6;
+      border-radius: size-pc(30, rem);
+      @include font-jp-medium();
+      @include sp {
+        padding: size-sp(3, rem) size-sp(24, rem);
+        font-size: size-sp(24, rem);
+      }
+    }
+
+    .secondary__title {
+      margin-top: size-pc(16, rem);
+      padding-bottom: 0;
+      font-size: size-pc(32, rem);
+      line-height: 1.625;
+      color: #000;
+      display: block;
+      letter-spacing: normal;
+      &::before, &::after {
+        display: none;
+      }
+      @include sp {
+        margin-top: size-sp(8, rem);
+        padding-bottom: size-sp(93, rem);
+        font-size: size-sp(40, rem);
+        line-height: 1.5;
+      }
+    }
+    .hashtag {
+      padding: size-pc(30, rem) 0;
+      font-size: size-pc(18, rem);
+      display: flex;
+      width: 100%;
+      position: relative;
+      &:before {
+        content: '';
+        min-width: size-pc(600, rem);
+        width: 100%;
+        height: size-pc(1, rem);
+        background-color: rgba($color: #1D3CC6, $alpha: .2);
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        @include sp {
+            width: 100%;
+            height: size-sp(2, rem);
+        }
+      }
+      &:after {
+        content: '';
+        width: size-pc(212, rem);
+        height: size-pc(3, rem);
+        background-color: #1D3CC6;
+        position: absolute;
+        left: 0;
+        bottom: size-pc(-1, rem);
+        @include sp {
+            width: size-sp(274, rem);
+            height: size-sp(6, rem);
+            bottom: size-pc(-2, rem);
+        }
+      }
+      li + li {
+        padding-left: size-pc(10, rem);
+      }
+      @include sp {
+        font-size: size-sp(24, rem);
+      }
+    }
+  }
+
+  &__desc01 {
+    margin-top: size-pc(132, rem);
+    @include sp {
+      margin-top: size-sp(67, rem);
+    }
+    &__cont {
+      display: flex;
+      align-items: center;
+      background-color: #FAFAFA;
+      @include sp {
+        display: block;
+      }
+      .thumb {
+        width: size-pc(665, rem);
+        height: size-pc(349, rem);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        img {
+          width: size-pc(665, rem);
+        }
+        @include sp {
+          width: size-sp(678, rem);
+          height: size-sp(356, rem);
+          img {
+            width: size-sp(678, rem);
+          }
+        }
+      }
+      .info {
+        padding-left: size-pc(49, rem);
+        width: calc(38.8786764706% - 3.0625rem);
+        @include sp {
+          padding: size-sp(34, rem) size-sp(40, rem);
+          width: 100%;
+          line-height: 1.8571428571;
+        }
+      }
+    }
+    .primary-btn {
+      margin-top: size-pc(50, rem);
+      a {
+        background-color: #00CB93;
+      }
+      @include sp {
+        margin-top: size-sp(68, rem);
+      }
+    }
+  }
+  &__btn-fixed {
+    padding: size-pc(30, rem) 0;
+    background-color: #fff;
+    position: fixed;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 3;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    &.is-show {
+      opacity: 1;
+    }
+    .primary-btn {
+      a {
+        background-color: #00CB93;
+      }
+    }
+  }
+  &__desc02 {
+    background-color: #FAFAFA;
+    .target1 {
+      margin-top: size-pc(50, rem);
+      padding-top: size-pc(120, rem);
+      @include sp {
+        padding-top: size-sp(130, rem);
+        margin-top: size-sp(143, rem);
+      }
+    }
+    .target2 {
+      padding-bottom: size-pc(30, rem);
+      @include sp {
+        padding-bottom: size-sp(53, rem);
+      }
+    }
+    &__item {
+      margin-bottom: size-pc(126, rem);
+      @include sp {
+        margin-bottom: size-sp(122, rem);
+      }
+      &:first-child {
+        .secondary__title {
+          margin-bottom: size-pc(47, rem);
+          @include sp {
+            margin-bottom: size-sp(40, rem);
+          }
+        }
+      }
+      &:last-child {
+        margin-bottom: 0;
+      }
+      > p {
+        padding: size-pc(30, rem) size-pc(44, rem) 0;
+        @include sp {
+          padding: size-sp(47, rem) 0 0;
+        }
+      }
+    }
+  }
+
+  &__desc03 {
+    margin-bottom: size-pc(206, rem);
+    padding-top: size-pc(74, rem);
+    @include sp {
+      margin-bottom: size-sp(146, rem);
+    }
+    .list-events {
+      margin-top: size-pc(48, rem);
+    }
+
+    h3 {
+      padding-top: size-pc(74, rem);
+      font-size: size-pc(20, rem);
+      @include font-en-medium();
+      color: #000;
+      letter-spacing: .1em;
+      @include sp {
+        padding-top: size-sp(147, rem);
+        font-size: size-sp(40, rem);
+        line-height: 1.5;
+      }
+    }
+    .primary-btn {
+      a {
+        background-color: #00CB93;
+        // color: #fff;
+        // &:after {
+        //   background-image: url(/img/common/btn_icon4.svg);
+        // }
+      }
+    }
+  }
+}
+
+.list-author {
+  margin-top: size-pc(80, rem);
+  margin-left: size-pc(42, rem);
+  display: flex;
+  flex-wrap: wrap;
+  @include sp {
+    margin-top: size-sp(90, rem);
+    margin-left: 0;
+  }
+  &__item {
+    color: #1D3CC6;
+    width: size-pc(310, rem);
+    margin-bottom: size-pc(80, rem);
+    margin-right: size-pc(20, rem);
+    @include sp {
+      width: size-sp(320, rem);
+      margin-right: size-sp(30, rem);
+      &:nth-child(even) {
+        margin-right: 0;
+      }
+    }
+    &-content {
+      padding-left: size-pc(20, rem);
+      border-left: 1px solid #1D3CC6;
+      @include sp {
+        padding-left: size-sp(35, rem);
+      }
+    }
+    &.no-image {
+      .position {
+        padding-bottom: 0;
+      }
+    }
+  }
+
+  .thumb {
+    width: size-pc(160, rem);
+    height: size-pc(160, rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    @include sp {
+      width: size-sp(260, rem);
+      height: size-sp(260, rem);
+    }
+    img {
+      width: size-pc(160, rem);
+      @include sp {
+        width: size-sp(260, rem);
+      }
+    }
+  }
+
+  .position {
+    padding-bottom: size-pc(12, rem);
+    @include sp {
+      padding-bottom: size-sp(24, rem);
+    }
+  }
+
+  .name {
+    font-size: size-pc(24, rem);
+    font-weight: 500;
+    padding-top: size-pc(12, rem);
+    @include sp {
+      font-size: size-sp(42, rem);
+      padding-top: size-sp(24, rem);
+    }
+  }
+
+}
+
+.list-events {
+  display: flex;
+  justify-content: left;
+  flex-wrap: wrap;
+  margin: 0 size-pc(-17, rem);
+  &__item {
+    width: size-pc(340, rem);
+    box-sizing: border-box;
+    background-color: #FAFAFA;
+    margin: size-pc(34, rem) size-pc(30, rem) size-pc(30, rem) 0;
+    position: relative;
+    @include sp {
+      width: size-pc(670, rem);
+    }
+
+    .img {
+      width: size-sp(340, rem);
+      height: size-sp(191, rem);
+      display: flex;
+      overflow: hidden;
+      @include sp {
+        width: size-sp(678, rem);
+        height: size-sp(356, rem);
+      }
+      img {
+        width: size-sp(340, rem);
+        @include sp {
+          width: size-sp(678, rem);
+        }
+      }
+    }
+
+    .label {
+      position: absolute;
+      @include font-jp-medium;
+      color: #fff;
+      padding: size-pc(2, rem) size-pc(18, rem);
+      top: size-pc(-34, rem);
+      right: 0;
+      border-radius: size-pc(5, rem) size-pc(5, rem) 0 0;
+      @include sp {
+        padding: 0 size-sp(18, rem);
+        top: auto;
+        bottom: 100%;
+        font-size: size-sp(24, rem);
+        line-height: size-sp(44, rem);
+        border-radius: size-sp(10, rem) size-sp(10, rem) 0 0;
+      }
+
+      &--color01 {
+        background-color: #3CBEDC;
+      }
+
+      &--color02 {
+        background-color: $blue__color;
+      }
+
+      &--color03 {
+        background-color: #454545;
+      }
+    }
+
+    .info {
+      padding: size-pc(25, rem) size-pc(25, rem) size-pc(58, rem);
+      box-sizing: border-box;
+
+      @include sp {
+        padding: size-sp(32, rem) size-sp(33, rem) size-sp(160, rem);
+      }
+
+      &__cate {
+        margin-bottom: size-pc(9, rem);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        @include font-jp-medium;
+        font-size: size-pc(12, rem);
+        line-height: 1.3;
+
+        @include sp {
+          margin-bottom: size-sp(24, rem);
+          font-size: size-sp(24, rem);
+          @include font-en-medium();
+        }
+
+        .txt {
+          color: #1D3CC6;
+        }
+
+        .txt-label {
+          display: flex;
+          align-items: center;
+
+          &__item {
+            color: #ffffff;
+            padding: size-pc(5, rem) size-pc(12, rem);
+            border-radius: size-pc(999, rem);
+
+            @include sp {
+              padding: size-sp(5, rem) size-sp(17, rem);
+            }
+
+            &:not(:first-child) {
+              margin-left: size-pc(12, rem);
+            }
+
+            &--01 {
+              background-color: #1D3CC6;
+            }
+
+            &--02 {
+              background-color: #1893FC;
+            }
+
+            &--03 {
+              background-color: #13C2C2;
+            }
+
+            &--04 {
+              background-color: #F5222D;
+            }
+
+            &--05 {
+              background-color: #707070;
+            }
+          }
+        }
+      }
+
+      &__ttl {
+        @include font-jp-medium;
+        line-height: 1.75;
+        color: #000000;
+        margin-bottom: size-pc(15, rem);
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        @include sp {
+          font-size: size-sp(32, rem);
+          margin-bottom: size-sp(31, rem);
+          line-height: 1.5;
+        }
+      }
+
+      &__txt {
+        line-height: 1.7;
+        margin-bottom: size-pc(20, rem);
+        font-size: size-pc(14, rem);
+        @include sp {
+          font-size: size-pc(28, rem);
+          line-height: size-pc(40, rem);
+        }
+        p {
+          display: flex;
+          &.location {
+            span + span {
+              display: -webkit-box;
+              -webkit-line-clamp: 2;
+              -webkit-box-orient: vertical;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              width: size-pc(215, rem);
+              @include sp {
+                width: size-sp(460, rem);
+              }
+            }
+          }
+        }
+      }
+
+      &__btn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: absolute;
+        left: size-pc(25, rem);
+        right: size-pc(25, rem);
+        bottom: size-pc(18, rem);
+        @include sp {
+          bottom: size-sp(40, rem);
+          left: size-sp(32, rem);
+          right: size-sp(32, rem);
+        }
+        .btn {
+          width: calc(50% - 0.375rem);
+
+          @include sp {
+            width: calc(50% - 0.75rem);
+          }
+
+          &:first-child {
+            background-color: #fff;
+            color: #454545;
+          }
+
+          &:last-child {
+            background-color: #00CB93;
+            color: #fff;
+            border-color: #00CB93;
+          }
+        }
+      }
+    }
+
+    .btn {
+      display: block;
+      border-radius: size-pc(999, rem);
+      padding: size-pc(3, rem) size-pc(10, rem);
+      letter-spacing: 0.02em;
+      @include font-jp-medium;
+      text-align: center;
+      border: size-pc(2, rem) solid #454545;
+      box-sizing: border-box;
+      text-decoration: none;
+
+      @include pc {
+        transition: 0.3s ease-in-out;
+      }
+
+      @include sp {
+        padding: size-sp(17, rem) size-sp(10, rem);
+        border-width: size-sp(4, rem);
+      }
+
+      &:hover {
+        text-decoration: none;
+
+        @include pc {
+          opacity: 0.8;
+        }
+      }
+    }
+
+
+  }
+}

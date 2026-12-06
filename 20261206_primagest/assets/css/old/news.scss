@@ -1,0 +1,241 @@
+@import 'common';
+
+
+.news {
+    a {
+        text-decoration: none;
+    }
+    .tabs-news {
+
+        &__btn {
+            margin: 0 auto;
+            padding: 0;
+            list-style: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            @include sp {
+                margin-left: size-sp(36, rem);
+                margin-right: size-sp(36, rem);
+                border-width: size-sp(2, rem);
+            }
+            &--item {
+                padding-bottom: size-pc(8, rem);
+                width: 25%;
+                border-bottom: size-pc(1, rem) solid #C4C4C4;
+                @include sp {
+                    padding-bottom: size-sp(16, rem);
+                }
+                a {
+                    @include font-jp-medium();
+                    width: 100%;
+                    color: #222;
+                    text-decoration: none;
+                    font-size: size-pc(16, rem);
+                    display: flex;
+                    justify-content: center;
+                    @include sp {
+                        font-size: size-sp(28, rem);
+                        padding: size-sp(17, rem) 0;
+                        white-space: nowrap;
+                    }
+                }
+                &:hover {
+                    a {
+                        color: #1D3CC6;
+                    }
+                }
+                &.active {
+                    border-color: #1D3CC6;
+                    border-width: size-pc(3, rem);
+                    @include sp {
+                        border-width: size-sp(6, rem);
+                    }
+                    a {
+                        color: #1D3CC6;
+                    }
+                }
+            }
+        }
+
+    }
+    .section__tabs {
+        margin-top: size-pc(44, rem);
+        position: relative;
+        @include sp {
+            margin-top: size-sp(127, rem);;
+        }
+        &__year {
+            text-align: right;
+            position: absolute;
+            top: size-pc(-75, rem);
+            left: 50%;
+            transform: translateX(-50%);
+
+            @include sp {
+                top: size-pc(-110, rem);
+                left: auto;
+                right: size-sp(40, rem);
+                transform: translateX(0);
+                width: 100%;
+                margin: 0;
+            }
+            select {
+                padding: size-pc(10, rem);
+                width: size-pc(138, rem);
+                height: size-pc(36, rem);
+                border: 1px solid #C7CDD3;
+                border-radius: size-pc(5, rem);
+                appearance: none;
+                background: #fff url(../img/news/arr_down_blue.svg) 93% 50% no-repeat;
+                background-size: size-pc(10, rem) auto;
+                font-size: size-pc(14, rem);
+                @include font-en-medium();
+                color: #36474E;
+                outline: none;
+                @include sp {
+                    padding: size-sp(20, rem);
+                    width: size-sp(262, rem);
+                    height: size-sp(68, rem);
+                    background-size: size-sp(20, rem) auto;
+                    background-position: 89% 50%;
+                    font-size: size-sp(25, rem);
+                }
+            }
+        }
+    }
+
+    .news-list {
+        margin-top: size-pc(25, rem);
+        @include sp {
+            margin-top: size-sp(24, rem);
+        }
+        &__item {
+            padding: size-pc(22, rem) 0 size-pc(17, rem);
+            border-bottom: 1px solid #EAEAEA;
+            display: flex;
+            align-items: flex-start;
+            @include pc {
+                &:hover {
+                    text-decoration: none;
+                    opacity: .8;
+                }
+            }
+            @include sp {
+                padding: size-sp(39, rem) 0 size-sp(37, rem);
+                flex-wrap: wrap;
+            }
+            span {
+                display: inline-block;
+                vertical-align: middle
+            }
+
+            .date {
+                @include font-en-light();
+                font-size: size-pc(14, rem);
+                letter-spacing: normal;
+                line-height: size-pc(26, rem);
+                color: rgba($color: #244554, $alpha: .5);
+                width: size-pc(95, rem);
+                @include sp {
+                    padding-top: size-sp(5, rem);
+                    font-size: size-sp(24, rem);
+                    width: size-sp(137, rem);
+                    line-height: size-sp(41, rem);
+                }
+            }
+
+            .category {
+                margin-top: size-pc(2, rem);
+                margin-right: size-pc(16, rem);
+                width: size-pc(87, rem);
+                height: size-pc(26, rem);
+                border-radius: size-pc(40, rem);
+                text-align: center;
+                color: #fff;
+                font-size: size-pc(12, rem);
+                line-height: size-pc(26, rem);
+                @include sp {
+                    width: size-sp(147, rem);
+                    height: size-sp(44, rem);
+                    font-size: size-sp(26, rem);
+                    line-height: size-sp(44, rem);
+                }
+                &--style-topics {
+                    background-color: #189CD3;
+                }
+                &--style-company-news {
+                    background-color: #1893FC;
+                }
+                &--style-services {
+                    background-color: #1D3CC6;
+                }
+            }
+
+            .desc {
+                padding-right: size-pc(10,rem);
+                font-size: size-pc(14, rem);
+                letter-spacing: normal;
+                line-height: 2.1428571429;
+                width: calc(100% - 12.375rem);
+                @include sp {
+                    padding-top: size-sp(16, rem);
+                    padding-right: 0;
+                    width: 100%;
+                    font-size: size-sp(28, rem);
+                    line-height: 1.5714285714;
+
+                    img {
+                        margin-left: size-sp(13, rem);
+                        margin-top: size-sp(-13, rem);
+                        width: size-sp(30, rem);
+                    }
+                }
+
+                img {
+                    margin-left: size-pc(8, rem);
+                    margin-top: size-pc(-5, rem);
+                }
+            }
+
+            &.new {
+                .desc {
+                    &:before {
+                        content: 'NEW';
+                        margin-right: size-pc(5, rem);
+                        padding: 0 size-pc(10, rem);
+                        border: 1px solid #FF2626;
+                        color: #FF2626;
+                        @include font-en();
+                        font-size: size-pc(14, rem);
+                        line-height: size-pc(18, rem);
+                        display: inline-block;
+                        @include sp {
+                            content: none;
+                        }
+                    }
+                }
+
+                .category {
+                    @include sp {
+                        position: relative;
+                        &:after {
+                            content: 'NEW';
+                            margin-left: size-sp(24, rem);
+                            padding: 0 size-sp(12, rem);
+                            border: 1px solid #FF2626;
+                            color: #FF2626;
+                            @include font-en();
+                            font-size: size-sp(26, rem);
+                            line-height: size-sp(32, rem);
+                            display: inline-block;
+                            position: absolute;
+                            top: size-sp(3, rem);
+                            left: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
